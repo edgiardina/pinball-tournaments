@@ -924,6 +924,12 @@ Gonzalez
 
 128256
 
+A.J.
+
+Gould
+
+80656
+
 Dustin
 
 Grossbier
@@ -1075,12 +1081,6 @@ Dee
 Ray
 
 80704
-
-Robert RedViper
-
-RedViper
-
-34883
 
 MAtthew
 
@@ -1236,14 +1236,6 @@ Andrews
 
 Early Group
 
-A.J.
-
-Gould
-
-80656
-
-Late Group
-
 James
 
 Ray
@@ -1275,6 +1267,30 @@ Peck
 138504
 
 Late Group
+
+Maximilian
+
+Marx
+
+17061
+
+No Preference
+
+Scott
+
+Stinchcomnbe
+
+72831
+
+No Preference
+
+Joshua
+
+Mackey
+
+146967
+
+No Preference
 
 Warm-Up Period
 
