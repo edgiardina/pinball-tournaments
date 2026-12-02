@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T07:07:37+00:00",
+ "generated_at": "2026-12-02T19:04:12+00:00",
  "events": {
   "indisc": [
    {
@@ -285,6 +285,56 @@
     "country": "GB",
     "website": "https://www.eastanglianpinballopen.com/tournaments/tournament-info-matchplay/",
     "prereg_flag_date": "2026-09-05"
+   }
+  ],
+  "pinspiratespinballrally": [
+   {
+    "ifpa_id": 122770,
+    "name": "Pins & Pirates Pinball Rally 2026 - 1990's",
+    "division": "90s Division",
+    "start": "2026-12-03",
+    "end": "2026-12-05",
+    "city": "Anaheim",
+    "stateprov": "CA",
+    "country": "US",
+    "website": "https://www.facebook.com/events/2578202125997119/",
+    "prereg_flag_date": null
+   },
+   {
+    "ifpa_id": 122773,
+    "name": "Pins & Pirates Pinball Rally 2026 - CLASSICS",
+    "division": "Classics",
+    "start": "2026-12-03",
+    "end": "2026-12-05",
+    "city": "Anaheim",
+    "stateprov": "CA",
+    "country": "US",
+    "website": "https://www.facebook.com/events/2578202125997119/",
+    "prereg_flag_date": null
+   },
+   {
+    "ifpa_id": 122772,
+    "name": "Pins & Pirates Pinball Rally 2026 - MAIN",
+    "division": "Main Tournament",
+    "start": "2026-12-03",
+    "end": "2026-12-06",
+    "city": "Anaheim",
+    "stateprov": "CA",
+    "country": "US",
+    "website": "https://www.facebook.com/events/2578202125997119/",
+    "prereg_flag_date": null
+   },
+   {
+    "ifpa_id": 122771,
+    "name": "Pins & Pirates Pinball Rally 2026 - Women's",
+    "division": "Womens Division",
+    "start": "2026-12-03",
+    "end": "2026-12-06",
+    "city": "Anaheim",
+    "stateprov": "CA",
+    "country": "US",
+    "website": "https://www.facebook.com/events/2578202125997119/",
+    "prereg_flag_date": null
    }
   ]
  },
