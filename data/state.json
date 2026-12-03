@@ -35,7 +35,7 @@
    "rejected": []
   },
   "auspo": {
-   "checked_at": "2026-12-02T09:00:00Z",
+   "checked_at": "2026-12-03T09:00:00Z",
    "fields": {},
    "rejected": []
   },
@@ -94,7 +94,7 @@
    "rejected": []
   },
   "d82spc": {
-   "checked_at": "2026-12-02T09:00:00Z",
+   "checked_at": "2026-12-03T09:00:00Z",
    "fields": {},
    "rejected": []
   },
@@ -168,7 +168,7 @@
    "rejected": []
   },
   "indisc": {
-   "checked_at": "2026-12-02T09:00:00Z",
+   "checked_at": "2026-12-03T09:00:00Z",
    "fields": {
     "discord_url": {
      "field": "discord_url",
@@ -176,7 +176,7 @@
      "quote": "<https://discord.gg/9hfvD3XKpf>",
      "url": "https://www.indisc.com/",
      "value": "https://discord.gg/9hfvD3XKpf",
-     "verified_at": "2026-12-02T09:00:00Z"
+     "verified_at": "2026-12-03T09:00:00Z"
     },
     "event_end": {
      "field": "event_end",
@@ -184,7 +184,7 @@
      "quote": "February 4th - 7th, 2027",
      "url": "https://www.indisc.com/",
      "value": "2027-02-07",
-     "verified_at": "2026-12-02T09:00:00Z"
+     "verified_at": "2026-12-03T09:00:00Z"
     },
     "event_start": {
      "field": "event_start",
@@ -192,7 +192,7 @@
      "quote": "February 4th - 7th, 2027",
      "url": "https://www.indisc.com/",
      "value": "2027-02-04",
-     "verified_at": "2026-12-02T09:00:00Z"
+     "verified_at": "2026-12-03T09:00:00Z"
     },
     "reg_status": {
      "field": "reg_status",
@@ -200,7 +200,7 @@
      "quote": "Get Tickets <https://buytickets.at/iepinball/2352180>",
      "url": "https://www.indisc.com/",
      "value": "open",
-     "verified_at": "2026-12-02T09:00:00Z"
+     "verified_at": "2026-12-03T09:00:00Z"
     },
     "reg_url": {
      "field": "reg_url",
@@ -208,7 +208,7 @@
      "quote": "Get Tickets <https://buytickets.at/iepinball/2352180>",
      "url": "https://www.indisc.com/",
      "value": "https://buytickets.at/iepinball/2352180",
-     "verified_at": "2026-12-02T09:00:00Z"
+     "verified_at": "2026-12-03T09:00:00Z"
     }
    },
    "rejected": []
@@ -353,6 +353,28 @@
    },
    "rejected": []
   },
+  "pinspiratespinballrally": {
+   "checked_at": "2026-12-03T09:00:00Z",
+   "fields": {
+    "event_end": {
+     "field": "event_end",
+     "first_seen_at": "2026-12-03T09:00:00Z",
+     "quote": "Sun, Dec 6, 2026",
+     "url": "https://www.captainsauctionwarehouse.com/events",
+     "value": "2026-12-06",
+     "verified_at": "2026-12-03T09:00:00Z"
+    },
+    "event_start": {
+     "field": "event_start",
+     "first_seen_at": "2026-12-03T09:00:00Z",
+     "quote": "Thu, Dec 3, 2026",
+     "url": "https://www.captainsauctionwarehouse.com/events",
+     "value": "2026-12-03",
+     "verified_at": "2026-12-03T09:00:00Z"
+    }
+   },
+   "rejected": []
+  },
   "pintastic": {
    "checked_at": "2026-11-27T08:50:00Z",
    "fields": {
@@ -438,7 +460,7 @@
    "rejected": []
   },
   "sss": {
-   "checked_at": "2026-12-02T09:00:00Z",
+   "checked_at": "2026-12-03T09:00:00Z",
    "fields": {},
    "rejected": []
   },
@@ -528,5 +550,5 @@
    "rejected": []
   }
  },
- "verified_at": "2026-12-02T08:41:37+00:00"
+ "verified_at": "2026-12-03T08:41:39+00:00"
 }

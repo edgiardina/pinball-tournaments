@@ -1,0 +1,18 @@
+{
+ "event_id": "pinspiratespinballrally",
+ "checked_at": "2026-12-03T09:00:00Z",
+ "claims": [
+  {
+   "field": "event_start",
+   "value": "2026-12-03",
+   "quote": "Thu, Dec 3, 2026",
+   "url": "https://www.captainsauctionwarehouse.com/events"
+  },
+  {
+   "field": "event_end",
+   "value": "2026-12-06",
+   "quote": "Sun, Dec 6, 2026",
+   "url": "https://www.captainsauctionwarehouse.com/events"
+  }
+ ]
+}
