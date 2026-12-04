@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T17:07:31+00:00",
+ "generated_at": "2026-12-04T18:10:35+00:00",
  "events": {
   "indisc": [
    {
@@ -328,6 +328,10 @@
   "midatlantic": {
    "season": 2026,
    "ifpa_id": 111065
+  },
+  "pinmasters": {
+   "season": 2027,
+   "ifpa_id": 125122
   },
   "pintastic": {
    "season": 2026,
