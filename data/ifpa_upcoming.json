@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T08:42:31+00:00",
+ "generated_at": "2026-12-04T17:07:31+00:00",
  "events": {
   "indisc": [
    {
@@ -288,7 +288,21 @@
     "prereg_flag_date": "2026-09-05"
    }
   ],
-  "pinspiratespinballrally": []
+  "pinspiratespinballrally": [],
+  "pinmasters": [
+   {
+    "ifpa_id": 125122,
+    "name": "IFPA Pin-Masters",
+    "division": "Main Tournament",
+    "start": "2027-03-05",
+    "end": "2027-03-07",
+    "city": "Ostrander",
+    "stateprov": "OH",
+    "country": "US",
+    "website": "http://www.ifpapinball.com/pinmasters",
+    "prereg_flag_date": null
+   }
+  ]
  },
  "spc": {
   "abileneshowdown": {
