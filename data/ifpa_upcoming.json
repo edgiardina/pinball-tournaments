@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T19:04:12+00:00",
+ "generated_at": "2026-12-04T08:42:31+00:00",
  "events": {
   "indisc": [
    {
@@ -87,18 +87,6 @@
   "sfge": [],
   "pincinnati": [
    {
-    "ifpa_id": 107604,
-    "name": "Pincinnati Strike Out Tournament",
-    "division": "Main Tournament",
-    "start": "2026-12-03",
-    "end": "2026-12-03",
-    "city": "Cincinnati",
-    "stateprov": "OH",
-    "country": "US",
-    "website": "https://www.pincinnati.com/tournaments.html#strike",
-    "prereg_flag_date": "2026-07-01"
-   },
-   {
     "ifpa_id": 107605,
     "name": "Pincinnati Whodey Memorial Match Play Tournament",
     "division": "Main Tournament",
@@ -168,7 +156,20 @@
     "prereg_flag_date": null
    }
   ],
-  "cactusjack": [],
+  "cactusjack": [
+   {
+    "ifpa_id": 125260,
+    "name": "Sun, Silverball Showdown 27 @ Murphy's Wk 1",
+    "division": "Main Tournament",
+    "start": "2027-01-03",
+    "end": "2027-01-03",
+    "city": "St Louis",
+    "stateprov": "MO",
+    "country": "US",
+    "website": "https://www.facebook.com/groups/murphys21pinball/",
+    "prereg_flag_date": null
+   }
+  ],
   "stlouis": [],
   "cleveland": [],
   "louisville": [],
@@ -287,56 +288,7 @@
     "prereg_flag_date": "2026-09-05"
    }
   ],
-  "pinspiratespinballrally": [
-   {
-    "ifpa_id": 122770,
-    "name": "Pins & Pirates Pinball Rally 2026 - 1990's",
-    "division": "90s Division",
-    "start": "2026-12-03",
-    "end": "2026-12-05",
-    "city": "Anaheim",
-    "stateprov": "CA",
-    "country": "US",
-    "website": "https://www.facebook.com/events/2578202125997119/",
-    "prereg_flag_date": null
-   },
-   {
-    "ifpa_id": 122773,
-    "name": "Pins & Pirates Pinball Rally 2026 - CLASSICS",
-    "division": "Classics",
-    "start": "2026-12-03",
-    "end": "2026-12-05",
-    "city": "Anaheim",
-    "stateprov": "CA",
-    "country": "US",
-    "website": "https://www.facebook.com/events/2578202125997119/",
-    "prereg_flag_date": null
-   },
-   {
-    "ifpa_id": 122772,
-    "name": "Pins & Pirates Pinball Rally 2026 - MAIN",
-    "division": "Main Tournament",
-    "start": "2026-12-03",
-    "end": "2026-12-06",
-    "city": "Anaheim",
-    "stateprov": "CA",
-    "country": "US",
-    "website": "https://www.facebook.com/events/2578202125997119/",
-    "prereg_flag_date": null
-   },
-   {
-    "ifpa_id": 122771,
-    "name": "Pins & Pirates Pinball Rally 2026 - Women's",
-    "division": "Womens Division",
-    "start": "2026-12-03",
-    "end": "2026-12-06",
-    "city": "Anaheim",
-    "stateprov": "CA",
-    "country": "US",
-    "website": "https://www.facebook.com/events/2578202125997119/",
-    "prereg_flag_date": null
-   }
-  ]
+  "pinspiratespinballrally": []
  },
  "spc": {
   "abileneshowdown": {
