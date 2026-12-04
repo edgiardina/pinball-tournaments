@@ -273,6 +273,24 @@
   "sha256": "b20645dd1c55c6a4d164c5dc65fced621cd4cc5669eb17b2e591f0c40317d8f9",
   "status": "ok"
  },
+ "https://www.ifpapinball.com/2027-ifpa-pin-masters-world-pin-golf-championships-registration-scheduled-for-january-2nd/": {
+  "changed_at": "2026-12-04T17:06:13+00:00",
+  "event_id": "pinmasters",
+  "fetched_at": "2026-12-04T17:06:13+00:00",
+  "file": "pinmasters--1.txt",
+  "last_ok_at": "2026-12-04T17:06:13+00:00",
+  "sha256": "d1204a6de018b65f9778c84e9f463da2efb778a70a5ef3f313c49681671ee6e9",
+  "status": "ok"
+ },
+ "https://www.ifpapinball.com/tournament_pages/pinmasters/": {
+  "changed_at": "2026-12-04T17:06:13+00:00",
+  "event_id": "pinmasters",
+  "fetched_at": "2026-12-04T17:06:13+00:00",
+  "file": "pinmasters--0.txt",
+  "last_ok_at": "2026-12-04T17:06:13+00:00",
+  "sha256": "1971569c39aee21c5f368abacd1ce69251148f31320f92c1f620c360c65d44cf",
+  "status": "ok"
+ },
  "https://www.indisc.com/": {
   "changed_at": "2026-12-03T08:40:22+00:00",
   "event_id": "indisc",

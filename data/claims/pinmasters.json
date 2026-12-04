@@ -1,0 +1,37 @@
+{
+ "event_id": "pinmasters",
+ "checked_at": "2026-12-04T00:00:00Z",
+ "claims": [
+  {
+   "field": "event_start",
+   "value": "2027-03-05",
+   "quote": "scheduled for March 5-7, 2027 at Tilt Amusements",
+   "url": "https://www.ifpapinball.com/tournament_pages/pinmasters/"
+  },
+  {
+   "field": "event_end",
+   "value": "2027-03-07",
+   "quote": "scheduled for March 5-7, 2027 at Tilt Amusements",
+   "url": "https://www.ifpapinball.com/tournament_pages/pinmasters/"
+  },
+  {
+   "field": "reg_opens",
+   "value": "2027-01-02T10:00",
+   "quote": "Registration will open on Saturday, January 2nd at 10:00 AM CST.",
+   "url": "https://www.ifpapinball.com/2027-ifpa-pin-masters-world-pin-golf-championships-registration-scheduled-for-january-2nd/",
+   "tz": "America/Chicago"
+  },
+  {
+   "field": "reg_status",
+   "value": "not_open",
+   "quote": "Registration will open on Saturday, January 2nd at 10:00 AM CST.",
+   "url": "https://www.ifpapinball.com/2027-ifpa-pin-masters-world-pin-golf-championships-registration-scheduled-for-january-2nd/"
+  },
+  {
+   "field": "player_cap",
+   "value": 144,
+   "quote": "limited to 144 players",
+   "url": "https://www.ifpapinball.com/2027-ifpa-pin-masters-world-pin-golf-championships-registration-scheduled-for-january-2nd/"
+  }
+ ]
+}
