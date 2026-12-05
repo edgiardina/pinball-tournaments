@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T18:10:35+00:00",
+ "generated_at": "2026-12-05T08:41:57+00:00",
  "events": {
   "indisc": [
    {
@@ -86,30 +86,6 @@
   "pinfest": [],
   "sfge": [],
   "pincinnati": [
-   {
-    "ifpa_id": 107605,
-    "name": "Pincinnati Whodey Memorial Match Play Tournament",
-    "division": "Main Tournament",
-    "start": "2026-12-04",
-    "end": "2026-12-06",
-    "city": "Cincinnati",
-    "stateprov": "OH",
-    "country": "US",
-    "website": "https://www.pincinnati.com/tournaments.html#match",
-    "prereg_flag_date": "2026-07-01"
-   },
-   {
-    "ifpa_id": 122743,
-    "name": "Pincinnati Women's 2026",
-    "division": "Main Tournament",
-    "start": "2026-12-04",
-    "end": "2026-12-05",
-    "city": "Cincinnati",
-    "stateprov": "OH",
-    "country": "US",
-    "website": "https://pincinnati.com/tournaments.html#womens",
-    "prereg_flag_date": null
-   },
    {
     "ifpa_id": 107603,
     "name": "Pincinnati Sunday Juniors",
