@@ -1,5 +1,60 @@
 {
  "events": {
+  "abileneshowdown": {
+   "checked_at": "2026-12-06T22:00:00Z",
+   "fields": {
+    "event_end": {
+     "field": "event_end",
+     "first_seen_at": "2026-12-06T22:00:00Z",
+     "quote": "NATIONAL Thursday February 25, 2027 through Sunday February 28, 2027",
+     "url": "https://sites.google.com/view/dfwpinballleague",
+     "value": "2027-02-28",
+     "verified_at": "2026-12-06T22:00:00Z"
+    },
+    "event_start": {
+     "field": "event_start",
+     "first_seen_at": "2026-12-06T22:00:00Z",
+     "quote": "NATIONAL Thursday February 25, 2027 through Sunday February 28, 2027",
+     "url": "https://sites.google.com/view/dfwpinballleague",
+     "value": "2027-02-25",
+     "verified_at": "2026-12-06T22:00:00Z"
+    },
+    "player_cap": {
+     "field": "player_cap",
+     "first_seen_at": "2026-12-06T22:00:00Z",
+     "quote": "Limited to 160 Players",
+     "url": "https://sites.google.com/view/dfwpinballleague",
+     "value": 160,
+     "verified_at": "2026-12-06T22:00:00Z"
+    },
+    "reg_opens": {
+     "field": "reg_opens",
+     "first_seen_at": "2026-12-06T22:00:00Z",
+     "quote": "Registration opens TUESDAY JANUARY 5, 2027 at 7:00 PM",
+     "tz": "America/Chicago",
+     "url": "https://sites.google.com/view/dfwpinballleague",
+     "value": "2027-01-05T19:00",
+     "verified_at": "2026-12-06T22:00:00Z"
+    },
+    "reg_status": {
+     "field": "reg_status",
+     "first_seen_at": "2026-12-06T22:00:00Z",
+     "quote": "Registration opens TUESDAY JANUARY 5, 2027 at 7:00 PM",
+     "url": "https://sites.google.com/view/dfwpinballleague",
+     "value": "not_open",
+     "verified_at": "2026-12-06T22:00:00Z"
+    },
+    "reg_url": {
+     "field": "reg_url",
+     "first_seen_at": "2026-12-06T22:00:00Z",
+     "quote": "https://www.eventbrite.com/e/the-5th-annual-abilene-showdown-main-event-tickets-2004689579497",
+     "url": "https://sites.google.com/view/dfwpinballleague",
+     "value": "https://www.eventbrite.com/e/the-5th-annual-abilene-showdown-main-event-tickets-2004689579497",
+     "verified_at": "2026-12-06T22:00:00Z"
+    }
+   },
+   "rejected": []
+  },
   "apf": {
    "checked_at": "2026-11-30T08:42:19Z",
    "fields": {
@@ -35,7 +90,7 @@
    "rejected": []
   },
   "auspo": {
-   "checked_at": "2026-12-06T09:00:00Z",
+   "checked_at": "2026-12-06T22:00:00Z",
    "fields": {},
    "rejected": []
   },
@@ -93,8 +148,13 @@
    "fields": {},
    "rejected": []
   },
+  "cleveland": {
+   "checked_at": "2026-12-06T22:00:00Z",
+   "fields": {},
+   "rejected": []
+  },
   "d82spc": {
-   "checked_at": "2026-12-06T09:00:00Z",
+   "checked_at": "2026-12-06T22:00:00Z",
    "fields": {},
    "rejected": []
   },
@@ -128,6 +188,11 @@
      "verified_at": "2026-12-05T09:00:00Z"
     }
    },
+   "rejected": []
+  },
+  "finsm": {
+   "checked_at": "2026-12-06T22:00:00Z",
+   "fields": {},
    "rejected": []
   },
   "flippersm": {
@@ -246,6 +311,11 @@
    },
    "rejected": []
   },
+  "nordwestschweizerflipper": {
+   "checked_at": "2026-12-06T22:00:00Z",
+   "fields": {},
+   "rejected": []
+  },
   "nwpas": {
    "checked_at": "2026-12-05T09:00:00Z",
    "fields": {
@@ -312,6 +382,11 @@
    },
    "rejected": []
   },
+  "pinagogo": {
+   "checked_at": "2026-12-06T22:00:00Z",
+   "fields": {},
+   "rejected": []
+  },
   "pinburgh": {
    "checked_at": "2026-12-05T09:00:00Z",
    "fields": {},
@@ -354,7 +429,7 @@
    "rejected": []
   },
   "pinmasters": {
-   "checked_at": "2026-12-06T09:00:00Z",
+   "checked_at": "2026-12-06T22:00:00Z",
    "fields": {
     "event_end": {
      "field": "event_end",
@@ -362,7 +437,7 @@
      "quote": "scheduled for March 5-7, 2027 at Tilt Amusements",
      "url": "https://www.ifpapinball.com/tournament_pages/pinmasters/",
      "value": "2027-03-07",
-     "verified_at": "2026-12-06T09:00:00Z"
+     "verified_at": "2026-12-06T22:00:00Z"
     },
     "event_start": {
      "field": "event_start",
@@ -370,7 +445,7 @@
      "quote": "scheduled for March 5-7, 2027 at Tilt Amusements",
      "url": "https://www.ifpapinball.com/tournament_pages/pinmasters/",
      "value": "2027-03-05",
-     "verified_at": "2026-12-06T09:00:00Z"
+     "verified_at": "2026-12-06T22:00:00Z"
     },
     "player_cap": {
      "field": "player_cap",
@@ -378,7 +453,7 @@
      "quote": "limited to 144 players",
      "url": "https://www.ifpapinball.com/2027-ifpa-pin-masters-world-pin-golf-championships-registration-scheduled-for-january-2nd/",
      "value": 144,
-     "verified_at": "2026-12-06T09:00:00Z"
+     "verified_at": "2026-12-06T22:00:00Z"
     },
     "reg_opens": {
      "field": "reg_opens",
@@ -387,7 +462,7 @@
      "tz": "America/Chicago",
      "url": "https://www.ifpapinball.com/2027-ifpa-pin-masters-world-pin-golf-championships-registration-scheduled-for-january-2nd/",
      "value": "2027-01-02T10:00",
-     "verified_at": "2026-12-06T09:00:00Z"
+     "verified_at": "2026-12-06T22:00:00Z"
     },
     "reg_status": {
      "field": "reg_status",
@@ -395,7 +470,7 @@
      "quote": "Registration will open on Saturday, January 2nd at 10:00 AM CST.",
      "url": "https://www.ifpapinball.com/2027-ifpa-pin-masters-world-pin-golf-championships-registration-scheduled-for-january-2nd/",
      "value": "not_open",
-     "verified_at": "2026-12-06T09:00:00Z"
+     "verified_at": "2026-12-06T22:00:00Z"
     }
    },
    "rejected": []
@@ -597,5 +672,5 @@
    "rejected": []
   }
  },
- "verified_at": "2026-12-06T08:41:06+00:00"
+ "verified_at": "2026-12-06T17:25:26+00:00"
 }

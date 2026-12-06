@@ -1,0 +1,43 @@
+{
+ "event_id": "abileneshowdown",
+ "checked_at": "2026-12-06T22:00:00Z",
+ "claims": [
+  {
+   "field": "event_start",
+   "value": "2027-02-25",
+   "quote": "NATIONAL Thursday February 25, 2027 through Sunday February 28, 2027",
+   "url": "https://sites.google.com/view/dfwpinballleague"
+  },
+  {
+   "field": "event_end",
+   "value": "2027-02-28",
+   "quote": "NATIONAL Thursday February 25, 2027 through Sunday February 28, 2027",
+   "url": "https://sites.google.com/view/dfwpinballleague"
+  },
+  {
+   "field": "reg_opens",
+   "value": "2027-01-05T19:00",
+   "tz": "America/Chicago",
+   "quote": "Registration opens TUESDAY JANUARY 5, 2027 at 7:00 PM",
+   "url": "https://sites.google.com/view/dfwpinballleague"
+  },
+  {
+   "field": "reg_status",
+   "value": "not_open",
+   "quote": "Registration opens TUESDAY JANUARY 5, 2027 at 7:00 PM",
+   "url": "https://sites.google.com/view/dfwpinballleague"
+  },
+  {
+   "field": "reg_url",
+   "value": "https://www.eventbrite.com/e/the-5th-annual-abilene-showdown-main-event-tickets-2004689579497",
+   "quote": "https://www.eventbrite.com/e/the-5th-annual-abilene-showdown-main-event-tickets-2004689579497",
+   "url": "https://sites.google.com/view/dfwpinballleague"
+  },
+  {
+   "field": "player_cap",
+   "value": 160,
+   "quote": "Limited to 160 Players",
+   "url": "https://sites.google.com/view/dfwpinballleague"
+  }
+ ]
+}
