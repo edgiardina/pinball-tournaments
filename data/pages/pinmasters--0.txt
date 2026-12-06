@@ -1,14 +1,14 @@
 <https://www.ifpapinball.com/>
 
-<https://store.steampowered.com/app/2328760/Pinball_FX/>
-
-<http://pinshades.me/>
+<https://sternpinball.com/game/the-uncanny-x-men/>
 
 <http://www.amdcoinop.com/>
 
-<https://bid.captainsauctionwarehouse.com/>
+<https://www.rs-pinball.at/>
 
-<https://pinball-universe.de/>
+<https://sternpinball.com/game/foo-fighters/>
+
+<http://pinshades.me/>
 
 About
 
@@ -466,73 +466,73 @@ Points
 
 Jane Verwys <https://www.ifpapinball.com/player.php?p=53105>
 
-669.61
+662.82
 
 2
 
 Samantha Bacon <https://www.ifpapinball.com/player.php?p=59655>
 
-634.21
+633.10
 
 3
 
 Emily Reilhan <https://www.ifpapinball.com/player.php?p=16600>
 
-579.51
+578.40
 
 4
 
 Kaylee Campbell <https://www.ifpapinball.com/player.php?p=34416>
 
-571.42
+570.31
 
 5
 
 Leslie Ruckman <https://www.ifpapinball.com/player.php?p=47411>
 
-569.06
+567.96
 
 6
 
 Ashley Weaver <https://www.ifpapinball.com/player.php?p=49083>
 
-532.51
+531.44
 
 7
 
 Stacey Moritz <https://www.ifpapinball.com/player.php?p=19758>
 
-494.47
+493.46
 
 8
 
 Miriam Nadler <https://www.ifpapinball.com/player.php?p=36799>
 
-489.55
+488.47
 
 9
 
 Valencia Kelly <https://www.ifpapinball.com/player.php?p=39067>
 
-477.74
+476.69
 
 10
 
 Stephanie Traub <https://www.ifpapinball.com/player.php?p=48800>
 
-462.84
+461.87
 
 11
 
 Deborah Tahlman <https://www.ifpapinball.com/player.php?p=40874>
 
-460.12
+459.12
 
 12
 
 Ailsa Riddell <https://www.ifpapinball.com/player.php?p=99758>
 
-455.74
+454.68
 
 13
 
@@ -544,13 +544,13 @@ Keri Wing <https://www.ifpapinball.com/player.php?p=20345>
 
 Elyza Brillantes <https://www.ifpapinball.com/player.php?p=90102>
 
-443.88
+442.94
 
 15
 
 Cindy Grote <https://www.ifpapinball.com/player.php?p=42345>
 
-442.55
+441.57
 
 16
 
@@ -568,31 +568,31 @@ Ripley Kalyn Smith <https://www.ifpapinball.com/player.php?p=23117>
 
 Alice Young <https://www.ifpapinball.com/player.php?p=81966>
 
-390.29
+389.33
 
 19
 
 Holly Koskinen <https://www.ifpapinball.com/player.php?p=44792>
 
-389.64
+388.76
 
 20
 
 Ariel Dutton <https://www.ifpapinball.com/player.php?p=82565>
 
-387.47
+386.52
 
 21
 
 Amanda Fincher <https://www.ifpapinball.com/player.php?p=81902>
 
-380.93
+380.60
 
 22
 
 Cassie Begay <https://www.ifpapinball.com/player.php?p=55350>
 
-369.58
+368.66
 
 23
 
@@ -610,7 +610,7 @@ Jackie Olson <https://www.ifpapinball.com/player.php?p=44320>
 
 Anna Wolk <https://www.ifpapinball.com/player.php?p=22248>
 
-358.81
+357.87
 
 Diamond Sponsors
 

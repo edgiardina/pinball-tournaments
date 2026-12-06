@@ -10,6 +10,10 @@ Current Games <https://pinballcapital.com/games/>
 
 Buy & Sell <https://pinballcapital.com/buy-sell/>
 
+Shop <https://pinballcapital.com/shop/>
+
+Cart <https://pinballcapital.com/cart/>
+
 Events <https://pinballcapital.com/events/>
 
 Calendar of Events <https://pinballcapital.com/events/>
@@ -33,6 +37,10 @@ Games <https://pinballcapital.com/games/>
 Current Games <https://pinballcapital.com/games/>
 
 Buy & Sell <https://pinballcapital.com/buy-sell/>
+
+Shop <https://pinballcapital.com/shop/>
+
+Cart <https://pinballcapital.com/cart/>
 
 Events <https://pinballcapital.com/events/>
 
@@ -64,10 +72,6 @@ Upcoming Events at The Pinball Capital
 
 There’s always something happening at The Pinball Capital. Join us for weekly tournaments, league nights, and youth-friendly events throughout the week.
 
-Fliptastic Youth Pinball Club <https://pinballcapital.com/event/fliptastic-youth-pinball-club/>
-
-December 5
-
 Matchplay League Night <https://pinballcapital.com/event/matchplay-league-night-2-6/>
 
 December 9
@@ -93,6 +97,18 @@ December 10
 -
 
 10:00 pm
+
+Strikes Tourney <https://pinballcapital.com/event/strikes-tourney-3/>
+
+December 11
+
+@
+
+7:00 pm
+
+-
+
+11:00 pm
 
 View All Events
 
@@ -174,6 +190,8 @@ Quick Links
 
 Home <https://pinballcapital.com/>
 
+Shop <https://pinballcapital.com/shop/>
+
 Games <https://pinballcapital.com/games/>
 
 Events <https://pinballcapital.com/events/>
@@ -183,6 +201,8 @@ About <https://pinballcapital.com/about-pinball-capital/>
 Contact Us <https://pinballcapital.com/contact-us/>
 
 Home <https://pinballcapital.com/>
+
+Shop <https://pinballcapital.com/shop/>
 
 Games <https://pinballcapital.com/games/>
 
@@ -213,10 +233,6 @@ wiz@pinballcapital.com
 
 Upcoming Events
 
-Fliptastic Youth Pinball Club <https://pinballcapital.com/event/fliptastic-youth-pinball-club/>
-
-December 5
-
 Matchplay League Night <https://pinballcapital.com/event/matchplay-league-night-2-6/>
 
 December 9
@@ -240,6 +256,18 @@ December 10
 -
 
 10:00 pm
+
+Strikes Tourney <https://pinballcapital.com/event/strikes-tourney-3/>
+
+December 11
+
+@
+
+7:00 pm
+
+-
+
+11:00 pm
 
 Copyright © 2025 - 2026 Pinball Capital LLC, All rights reserved.
 

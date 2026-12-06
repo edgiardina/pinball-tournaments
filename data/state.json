@@ -35,7 +35,7 @@
    "rejected": []
   },
   "auspo": {
-   "checked_at": "2026-12-05T09:00:00Z",
+   "checked_at": "2026-12-06T09:00:00Z",
    "fields": {},
    "rejected": []
   },
@@ -94,7 +94,7 @@
    "rejected": []
   },
   "d82spc": {
-   "checked_at": "2026-12-05T09:00:00Z",
+   "checked_at": "2026-12-06T09:00:00Z",
    "fields": {},
    "rejected": []
   },
@@ -354,7 +354,7 @@
    "rejected": []
   },
   "pinmasters": {
-   "checked_at": "2026-12-05T09:00:00Z",
+   "checked_at": "2026-12-06T09:00:00Z",
    "fields": {
     "event_end": {
      "field": "event_end",
@@ -362,7 +362,7 @@
      "quote": "scheduled for March 5-7, 2027 at Tilt Amusements",
      "url": "https://www.ifpapinball.com/tournament_pages/pinmasters/",
      "value": "2027-03-07",
-     "verified_at": "2026-12-05T09:00:00Z"
+     "verified_at": "2026-12-06T09:00:00Z"
     },
     "event_start": {
      "field": "event_start",
@@ -370,7 +370,7 @@
      "quote": "scheduled for March 5-7, 2027 at Tilt Amusements",
      "url": "https://www.ifpapinball.com/tournament_pages/pinmasters/",
      "value": "2027-03-05",
-     "verified_at": "2026-12-05T09:00:00Z"
+     "verified_at": "2026-12-06T09:00:00Z"
     },
     "player_cap": {
      "field": "player_cap",
@@ -378,7 +378,7 @@
      "quote": "limited to 144 players",
      "url": "https://www.ifpapinball.com/2027-ifpa-pin-masters-world-pin-golf-championships-registration-scheduled-for-january-2nd/",
      "value": 144,
-     "verified_at": "2026-12-05T09:00:00Z"
+     "verified_at": "2026-12-06T09:00:00Z"
     },
     "reg_opens": {
      "field": "reg_opens",
@@ -387,7 +387,7 @@
      "tz": "America/Chicago",
      "url": "https://www.ifpapinball.com/2027-ifpa-pin-masters-world-pin-golf-championships-registration-scheduled-for-january-2nd/",
      "value": "2027-01-02T10:00",
-     "verified_at": "2026-12-05T09:00:00Z"
+     "verified_at": "2026-12-06T09:00:00Z"
     },
     "reg_status": {
      "field": "reg_status",
@@ -395,7 +395,7 @@
      "quote": "Registration will open on Saturday, January 2nd at 10:00 AM CST.",
      "url": "https://www.ifpapinball.com/2027-ifpa-pin-masters-world-pin-golf-championships-registration-scheduled-for-january-2nd/",
      "value": "not_open",
-     "verified_at": "2026-12-05T09:00:00Z"
+     "verified_at": "2026-12-06T09:00:00Z"
     }
    },
    "rejected": []
@@ -507,7 +507,7 @@
    "rejected": []
   },
   "sss": {
-   "checked_at": "2026-12-05T09:00:00Z",
+   "checked_at": "2026-12-06T09:00:00Z",
    "fields": {},
    "rejected": []
   },
@@ -597,5 +597,5 @@
    "rejected": []
   }
  },
- "verified_at": "2026-12-05T08:41:08+00:00"
+ "verified_at": "2026-12-06T08:41:06+00:00"
 }
