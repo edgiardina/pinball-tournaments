@@ -1,0 +1,138 @@
+{
+ "abileneshowdown": {
+  "at": "2026-12-06",
+  "found": "https://sites.google.com/view/dfwpinballleague",
+  "query": "Abilene Showdown pinball tournament"
+ },
+ "borspinballopen": {
+  "at": "2026-12-06",
+  "found": null,
+  "query": "Borås Pinball Open",
+  "tried": [
+   "https://pinballseye.se/"
+  ]
+ },
+ "concordopen": {
+  "at": "2026-12-06",
+  "found": null,
+  "query": "Concord Open pinball tournament California",
+  "tried": [
+   "https://www.theflipperroom.com/",
+   "https://flipperroom.com/"
+  ]
+ },
+ "emeraldcitycup": {
+  "at": "2026-12-06",
+  "found": null,
+  "query": "Emerald City Cup pinball Seattle",
+  "tried": [
+   "https://seattlepinballservices.com/",
+   "https://www.emeraldcitycup.com/"
+  ]
+ },
+ "epc": {
+  "at": "2026-12-06",
+  "found": null,
+  "query": "European Pinball Championship 2027 EPC host website",
+  "tried": [
+   "https://epc2026.se/",
+   "https://epc2027.de/",
+   "https://www.epc2026.info/"
+  ]
+ },
+ "frenchmasters": {
+  "at": "2026-12-06",
+  "found": null,
+  "query": "French Pinball Masters Open de France Seclin flipper",
+  "tried": [
+   "https://www.maxipinball.com/",
+   "https://www.barcadia.fr/",
+   "https://opendefrance.fr/"
+  ]
+ },
+ "gpm": {
+  "at": "2026-12-06",
+  "found": null,
+  "query": "German Pinball Masters Echzell",
+  "tried": [
+   "https://www.freddys-pinball-paradise.de/",
+   "https://www.german-pinball-masters.de/"
+  ]
+ },
+ "gpo": {
+  "at": "2026-12-06",
+  "found": null,
+  "query": "German Pinball Open GPO Bielefeld",
+  "tried": [
+   "https://www.german-pinball-open.de/",
+   "https://germanpinballopen.de/",
+   "https://www.gpo-pinball.de/"
+  ]
+ },
+ "hikerclassiccup": {
+  "at": "2026-12-06",
+  "found": null,
+  "query": "Hiker Classic Cup pinball Salisbury Adelaide",
+  "tried": [
+   "https://bpac.com.au/"
+  ]
+ },
+ "lpa": {
+  "at": "2026-12-06",
+  "found": null,
+  "query": "LPA Open Lund pinball",
+  "tried": [
+   "https://lundpinballacademy.se/",
+   "https://lundpinballacademy.se/taevlingar/",
+   "https://www.lpa.nu/",
+   "https://lundpinball.se/"
+  ]
+ },
+ "midatlantic": {
+  "at": "2026-12-06",
+  "found": null,
+  "query": "Delaware Pinball Collective Mid-Atlantic Pinball Open official site",
+  "tried": [
+   "https://www.delawarepinballcollective.com/",
+   "https://www.delawarepinballcollective.com/tournaments-new",
+   "https://www.delawarepinballcollective.com/events-new",
+   "https://www.midatlanticpinballopen.com/"
+  ]
+ },
+ "obxflippersarcadefallpin": {
+  "at": "2026-12-06",
+  "found": null,
+  "query": "OBX Flippers Arcade Fall Pinball Bash Grandy",
+  "tried": []
+ },
+ "southeastflipperfestival": {
+  "at": "2026-12-06",
+  "found": null,
+  "query": "Southeast Flipper Festival Marietta pinball",
+  "tried": []
+ },
+ "stlouis": {
+  "at": "2026-12-06",
+  "found": null,
+  "query": "St. Louis Area Pinball Championship SLAPC",
+  "tried": [
+   "https://www.stlpinball.com/",
+   "https://slapinball.com/"
+  ]
+ },
+ "sweepercitypinballchampi": {
+  "at": "2026-12-06",
+  "found": null,
+  "query": "Sweeper City Pinball Championships North Canton",
+  "tried": [
+   "https://www.sweepercity.com/",
+   "https://sweepercitypinball.com/"
+  ]
+ },
+ "winterbashyearendpinball": {
+  "at": "2026-12-06",
+  "found": null,
+  "query": "Winter Bash Year End Pinball Tournament Wood River",
+  "tried": []
+ }
+}

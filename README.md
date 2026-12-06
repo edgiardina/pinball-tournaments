@@ -18,6 +18,7 @@ calendar. A script checks each date against the exact page text before the date 
 | `data/catalog.json` | The list of events to track. Edit it by hand. | When you add or remove an event |
 | `scripts/discover.py` | Gets the upcoming IFPA tournaments and matches them to catalog events by name. With `--spc` (the nightly build only), it also finds the Stern Pro Circuit events from the IFPA tournament details. | Nightly, GitHub Action |
 | `scripts/intake.py` | Reads an "Add an event" or "Suggest a website" issue. Changes `data/catalog.json` if the request passes the rules below. Replies and closes the issue. | When someone opens an issue |
+| `scripts/check_site.py` | Lists the events with no website that have not had a web search in 30 days. The Claude routine searches for each one and records the result in `data/site_search.json`. A page goes on the nightly check only if it passes the "Suggest a website" rules. | Nightly, Claude routine |
 | `scripts/fetch_pages.py` | Saves the text of each organizer page in `data/pages/`. | Nightly, Claude routine |
 | Claude routine | Reads the changed pages and writes `data/claims/<event>.json`. See `ROUTINE.md`. | Nightly |
 | `scripts/verify.py` | Accepts a claim only when its quote is on the page and the date agrees with the quote. Writes `data/state.json`. | After each claims update |
