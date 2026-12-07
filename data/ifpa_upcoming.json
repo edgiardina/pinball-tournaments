@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T08:41:57+00:00",
+ "generated_at": "2026-12-07T08:42:27+00:00",
  "events": {
   "indisc": [
    {
@@ -85,20 +85,7 @@
   "sss": [],
   "pinfest": [],
   "sfge": [],
-  "pincinnati": [
-   {
-    "ifpa_id": 107603,
-    "name": "Pincinnati Sunday Juniors",
-    "division": "Juniors Division",
-    "start": "2026-12-06",
-    "end": "2026-12-06",
-    "city": "Cincinnati",
-    "stateprov": "OH",
-    "country": "US",
-    "website": "https://www.pincinnati.com/",
-    "prereg_flag_date": null
-   }
-  ],
+  "pincinnati": [],
   "calextreme": [],
   "gspf": [],
   "freeplayflorida": [],
