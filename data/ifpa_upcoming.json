@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T23:09:27+00:00",
+ "generated_at": "2026-12-08T21:31:52+00:00",
  "events": {
   "indisc": [
    {
@@ -54,7 +54,44 @@
   "pinburgh": [],
   "papa": [],
   "ukopen": [],
-  "epc": [],
+  "epc": [
+   {
+    "ifpa_id": 125876,
+    "name": "European Pinball Championship 2027 - Classics",
+    "division": "Classics",
+    "start": "2027-05-07",
+    "end": "2027-05-09",
+    "city": "Genarp",
+    "stateprov": "Skå",
+    "country": "SE",
+    "website": "https://www.europinball.org/",
+    "prereg_flag_date": "2027-01-07"
+   },
+   {
+    "ifpa_id": 125968,
+    "name": "European Pinball Championship 2027 - Senior",
+    "division": "Seniors Division",
+    "start": "2027-05-07",
+    "end": "2027-05-09",
+    "city": "Genarp",
+    "stateprov": "Skå",
+    "country": "SE",
+    "website": "https://www.europinball.org/",
+    "prereg_flag_date": "2027-01-07"
+   },
+   {
+    "ifpa_id": 125877,
+    "name": "European Pinball Championship 2027 - Youth",
+    "division": "Juniors Division",
+    "start": "2027-05-07",
+    "end": "2027-05-09",
+    "city": "Genarp",
+    "stateprov": "Skå",
+    "country": "SE",
+    "website": "https://www.europinball.org/",
+    "prereg_flag_date": "2027-01-07"
+   }
+  ],
   "yegpin": [],
   "starfighters": [],
   "nwpc": [],
@@ -199,20 +236,7 @@
   "hikerclassiccup": [],
   "sweepercitypinballchampi": [],
   "concordopen": [],
-  "southeastflipperfestival": [
-   {
-    "ifpa_id": 123902,
-    "name": "Southeast Flipper Festival Winter 2027",
-    "division": "Main Tournament",
-    "start": "2027-02-25",
-    "end": "2027-02-28",
-    "city": "Marietta",
-    "stateprov": "GA",
-    "country": "US",
-    "website": "https://www.facebook.com/groups/georgiapinball",
-    "prereg_flag_date": null
-   }
-  ],
+  "southeastflipperfestival": [],
   "eastanglianpinballopen": [
    {
     "ifpa_id": 116238,
@@ -306,7 +330,7 @@
   },
   "stlouis": {
    "season": 2026,
-   "ifpa_id": 121827
+   "ifpa_id": 121994
   },
   "tpf": {
    "season": 2027,
