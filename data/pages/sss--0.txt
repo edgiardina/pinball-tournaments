@@ -12,7 +12,11 @@ Buy & Sell <https://pinballcapital.com/buy-sell/>
 
 Shop <https://pinballcapital.com/shop/>
 
+The Pinball Capital Store <https://pinballcapital.com/shop/>
+
 Cart <https://pinballcapital.com/cart/>
+
+Store Policies <https://pinballcapital.com/store-policies/>
 
 Events <https://pinballcapital.com/events/>
 
@@ -40,7 +44,11 @@ Buy & Sell <https://pinballcapital.com/buy-sell/>
 
 Shop <https://pinballcapital.com/shop/>
 
+The Pinball Capital Store <https://pinballcapital.com/shop/>
+
 Cart <https://pinballcapital.com/cart/>
+
+Store Policies <https://pinballcapital.com/store-policies/>
 
 Events <https://pinballcapital.com/events/>
 
@@ -83,8 +91,6 @@ December 9
 -
 
 10:00 pm
-
-Finalists Only
 
 Play Harry Potter with Designer Eric Meunier <https://pinballcapital.com/event/play-harry-potter-with-designer-eric-meunier/>
 

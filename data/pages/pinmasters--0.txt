@@ -1,14 +1,14 @@
 <https://www.ifpapinball.com/>
 
-<https://bid.captainsauctionwarehouse.com/>
+<http://www.amdcoinop.com/>
 
-<http://sternpinball.com/games/deadpool/pro>
+<https://undertheglasspinball.com/>
 
-<https://zenstudios.com/news/star-trek-the-next-generation-is-coming-to-pinball-fx-on-august-24/>
+<https://www.atgames.net/arcades/atgames-leaderboard-tournaments/>
 
-<https://www.gameroomguys.com/games/pinball>
+<https://sternpinball.com/game/elviras-house-of-horrors/>
 
-<https://store.steampowered.com/app/2328760/Pinball_FX/>
+<https://www.pinballfx.com/>
 
 About
 
@@ -310,121 +310,121 @@ Points
 
 Jason Zahler <https://www.ifpapinball.com/player.php?p=11938>
 
-3529.26
+3529.51
 
 2
 
 Zach McCarthy <https://www.ifpapinball.com/player.php?p=8202>
 
-2981.33
+2981.76
 
 3
 
 Arvid Flygare <https://www.ifpapinball.com/player.php?p=49549>
 
-2977.30
+2977.76
 
 4
 
 Viggo Löwgren <https://www.ifpapinball.com/player.php?p=16004>
 
-2918.14
+2918.63
 
 5
 
 Escher Lefkoff <https://www.ifpapinball.com/player.php?p=1605>
 
-2798.80
+2799.20
 
 6
 
 Eric Stone <https://www.ifpapinball.com/player.php?p=90>
 
-2741.77
+2742.04
 
 7
 
 Timber Engelbeen <https://www.ifpapinball.com/player.php?p=9604>
 
-2687.32
+2687.83
 
 8
 
-Raymond Davidson <https://www.ifpapinball.com/player.php?p=2576>
+Gregory Kennedy <https://www.ifpapinball.com/player.php?p=18933>
 
-2434.54
+2464.08
 
 9
 
-Gregory Kennedy <https://www.ifpapinball.com/player.php?p=18933>
+Raymond Davidson <https://www.ifpapinball.com/player.php?p=2576>
 
-2397.64
+2435.04
 
 10
 
 Jared August <https://www.ifpapinball.com/player.php?p=10654>
 
-2256.26
+2237.49
 
 11
 
 Daniele Celestino Acciari <https://www.ifpapinball.com/player.php?p=1256>
 
-2204.29
+2204.82
 
 12
 
 Sterling Mitoska <https://www.ifpapinball.com/player.php?p=43171>
 
-2104.71
+2097.67
 
 13
 
 Jack Slovacek <https://www.ifpapinball.com/player.php?p=20479>
 
-2095.56
+2096.09
 
 14
 
 Lukas Ott <https://www.ifpapinball.com/player.php?p=35399>
 
-2020.93
+2021.46
 
 15
 
 Paul Englert <https://www.ifpapinball.com/player.php?p=33082>
 
-1882.03
+1882.57
 
 16
 
 Dante Oliva <https://www.ifpapinball.com/player.php?p=17253>
 
-1866.23
+1866.91
 
 17
 
 Noah Sicard <https://www.ifpapinball.com/player.php?p=109318>
 
-1856.48
+1857.02
 
 18
 
 Luke Nahorniak <https://www.ifpapinball.com/player.php?p=29954>
 
-1798.63
+1801.97
 
 19
 
 Carlos Delaserda <https://www.ifpapinball.com/player.php?p=40612>
 
-1750.36
+1788.43
 
 20
 
 Tim Hansen <https://www.ifpapinball.com/player.php?p=1376>
 
-1747.41
+1747.42
 
 21
 
@@ -436,25 +436,25 @@ Dalton Ely <https://www.ifpapinball.com/player.php?p=59732>
 
 Walt Wood <https://www.ifpapinball.com/player.php?p=7176>
 
-1715.01
+1715.22
 
 23
 
 Preston Currie <https://www.ifpapinball.com/player.php?p=86367>
 
-1686.18
+1686.65
 
 24
 
 Peter Andersen <https://www.ifpapinball.com/player.php?p=21932>
 
-1664.40
+1664.61
 
 25
 
 Nick Weyna <https://www.ifpapinball.com/player.php?p=28763>
 
-1642.85
+1643.39
 
 Rank
 
@@ -472,13 +472,13 @@ Jane Verwys <https://www.ifpapinball.com/player.php?p=53105>
 
 Samantha Bacon <https://www.ifpapinball.com/player.php?p=59655>
 
-633.10
+633.11
 
 3
 
 Emily Reilhan <https://www.ifpapinball.com/player.php?p=16600>
 
-578.40
+578.41
 
 4
 
@@ -496,19 +496,19 @@ Leslie Ruckman <https://www.ifpapinball.com/player.php?p=47411>
 
 Ashley Weaver <https://www.ifpapinball.com/player.php?p=49083>
 
-531.44
+531.45
 
 7
 
 Stacey Moritz <https://www.ifpapinball.com/player.php?p=19758>
 
-493.46
+493.47
 
 8
 
 Miriam Nadler <https://www.ifpapinball.com/player.php?p=36799>
 
-488.47
+488.48
 
 9
 
@@ -532,7 +532,7 @@ Deborah Tahlman <https://www.ifpapinball.com/player.php?p=40874>
 
 Ailsa Riddell <https://www.ifpapinball.com/player.php?p=99758>
 
-454.68
+454.69
 
 13
 
@@ -550,7 +550,7 @@ Elyza Brillantes <https://www.ifpapinball.com/player.php?p=90102>
 
 Cindy Grote <https://www.ifpapinball.com/player.php?p=42345>
 
-441.57
+441.58
 
 16
 
@@ -586,7 +586,7 @@ Ariel Dutton <https://www.ifpapinball.com/player.php?p=82565>
 
 Amanda Fincher <https://www.ifpapinball.com/player.php?p=81902>
 
-380.60
+380.61
 
 22
 
@@ -650,8 +650,6 @@ Platinum Sponsors
 
 <https://fortwaynepinball.com/>
 
-<https://www.per-accurate.com/led-arcade-pinball-slot-machine-bulbs/?utm_source=IFPA&utm_medium=side-nav>
-
 <https://pinmonk.com/>
 
 <https://www.lumberjackjohnnys.com/>
@@ -675,6 +673,8 @@ Gold Sponsors
 <https://www.ulekstore.com/>
 
 <https://www.titanpinball.com/>
+
+<https://www.per-accurate.com/led-arcade-pinball-slot-machine-bulbs/?utm_source=IFPA&utm_medium=side-nav>
 
 <https://www.avshomearcade.com/>
 
