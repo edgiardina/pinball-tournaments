@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T21:31:52+00:00",
+ "generated_at": "2026-12-10T00:17:14+00:00",
  "events": {
   "indisc": [
    {
@@ -56,6 +56,18 @@
   "ukopen": [],
   "epc": [
    {
+    "ifpa_id": 126033,
+    "name": "European Pinball Championship 2027",
+    "division": "Main Tournament",
+    "start": "2027-05-07",
+    "end": "2027-05-09",
+    "city": "Genarp",
+    "stateprov": "Skå",
+    "country": "SE",
+    "website": "https://www.europinball.org/",
+    "prereg_flag_date": "2027-01-07"
+   },
+   {
     "ifpa_id": 125876,
     "name": "European Pinball Championship 2027 - Classics",
     "division": "Classics",
@@ -71,6 +83,18 @@
     "ifpa_id": 125968,
     "name": "European Pinball Championship 2027 - Senior",
     "division": "Seniors Division",
+    "start": "2027-05-07",
+    "end": "2027-05-09",
+    "city": "Genarp",
+    "stateprov": "Skå",
+    "country": "SE",
+    "website": "https://www.europinball.org/",
+    "prereg_flag_date": "2027-01-07"
+   },
+   {
+    "ifpa_id": 126032,
+    "name": "European Pinball Championship 2027 - Women",
+    "division": "Womens Division",
     "start": "2027-05-07",
     "end": "2027-05-09",
     "city": "Genarp",
@@ -149,8 +173,8 @@
     "division": "Main Tournament",
     "start": "2027-01-09",
     "end": "2027-01-09",
-    "city": "",
-    "stateprov": "",
+    "city": "Foxborough",
+    "stateprov": "MA",
     "country": "US",
     "website": "https://newenglandpinballchampionship.com/",
     "prereg_flag_date": null
