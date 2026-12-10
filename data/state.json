@@ -89,8 +89,18 @@
    },
    "rejected": []
   },
+  "apo": {
+   "checked_at": "2026-12-10T09:00:00Z",
+   "fields": {},
+   "rejected": []
+  },
   "auspo": {
-   "checked_at": "2026-12-09T09:00:00Z",
+   "checked_at": "2026-12-10T09:00:00Z",
+   "fields": {},
+   "rejected": []
+  },
+  "beach": {
+   "checked_at": "2026-12-10T09:00:00Z",
    "fields": {},
    "rejected": []
   },
@@ -154,12 +164,17 @@
    "rejected": []
   },
   "d82spc": {
-   "checked_at": "2026-12-09T09:00:00Z",
+   "checked_at": "2026-12-10T09:00:00Z",
    "fields": {},
    "rejected": []
   },
   "dpo": {
    "checked_at": "2026-12-05T09:00:00Z",
+   "fields": {},
+   "rejected": []
+  },
+  "eastanglianpinballopen": {
+   "checked_at": "2026-12-10T09:00:00Z",
    "fields": {},
    "rejected": []
   },
@@ -382,6 +397,11 @@
    },
    "rejected": []
   },
+  "pasttimesarcademegamatch": {
+   "checked_at": "2026-12-10T09:00:00Z",
+   "fields": {},
+   "rejected": []
+  },
   "pinagogo": {
    "checked_at": "2026-12-06T22:00:00Z",
    "fields": {},
@@ -423,7 +443,7 @@
    "rejected": []
   },
   "pinmasters": {
-   "checked_at": "2026-12-09T09:00:00Z",
+   "checked_at": "2026-12-10T09:00:00Z",
    "fields": {
     "event_end": {
      "field": "event_end",
@@ -431,7 +451,7 @@
      "quote": "scheduled for March 5-7, 2027 at Tilt Amusements",
      "url": "https://www.ifpapinball.com/tournament_pages/pinmasters/",
      "value": "2027-03-07",
-     "verified_at": "2026-12-09T09:00:00Z"
+     "verified_at": "2026-12-10T09:00:00Z"
     },
     "event_start": {
      "field": "event_start",
@@ -439,7 +459,7 @@
      "quote": "scheduled for March 5-7, 2027 at Tilt Amusements",
      "url": "https://www.ifpapinball.com/tournament_pages/pinmasters/",
      "value": "2027-03-05",
-     "verified_at": "2026-12-09T09:00:00Z"
+     "verified_at": "2026-12-10T09:00:00Z"
     },
     "player_cap": {
      "field": "player_cap",
@@ -447,7 +467,7 @@
      "quote": "limited to 144 players",
      "url": "https://www.ifpapinball.com/2027-ifpa-pin-masters-world-pin-golf-championships-registration-scheduled-for-january-2nd/",
      "value": 144,
-     "verified_at": "2026-12-09T09:00:00Z"
+     "verified_at": "2026-12-10T09:00:00Z"
     },
     "reg_opens": {
      "field": "reg_opens",
@@ -456,7 +476,7 @@
      "tz": "America/Chicago",
      "url": "https://www.ifpapinball.com/2027-ifpa-pin-masters-world-pin-golf-championships-registration-scheduled-for-january-2nd/",
      "value": "2027-01-02T10:00",
-     "verified_at": "2026-12-09T09:00:00Z"
+     "verified_at": "2026-12-10T09:00:00Z"
     },
     "reg_status": {
      "field": "reg_status",
@@ -464,7 +484,7 @@
      "quote": "Registration will open on Saturday, January 2nd at 10:00 AM CST.",
      "url": "https://www.ifpapinball.com/2027-ifpa-pin-masters-world-pin-golf-championships-registration-scheduled-for-january-2nd/",
      "value": "not_open",
-     "verified_at": "2026-12-09T09:00:00Z"
+     "verified_at": "2026-12-10T09:00:00Z"
     }
    },
    "rejected": []
@@ -475,7 +495,7 @@
    "rejected": []
   },
   "pintastic": {
-   "checked_at": "2026-12-09T09:00:00Z",
+   "checked_at": "2026-12-10T09:00:00Z",
    "fields": {
     "event_end": {
      "field": "event_end",
@@ -483,7 +503,7 @@
      "quote": "April 8–11, 2027",
      "url": "https://pintasticnewengland.com/",
      "value": "2027-04-11",
-     "verified_at": "2026-12-09T09:00:00Z"
+     "verified_at": "2026-12-10T09:00:00Z"
     },
     "event_start": {
      "field": "event_start",
@@ -491,7 +511,7 @@
      "quote": "April 8–11, 2027",
      "url": "https://pintasticnewengland.com/",
      "value": "2027-04-08",
-     "verified_at": "2026-12-09T09:00:00Z"
+     "verified_at": "2026-12-10T09:00:00Z"
     },
     "headline": {
      "field": "headline",
@@ -499,7 +519,7 @@
      "quote": "The 2027 competition schedule is coming soon.",
      "url": "https://pintasticnewengland.com/",
      "value": "The 2027 competition schedule is coming soon.",
-     "verified_at": "2026-12-09T09:00:00Z"
+     "verified_at": "2026-12-10T09:00:00Z"
     },
     "reg_opens": {
      "field": "reg_opens",
@@ -507,7 +527,7 @@
      "quote": "Pass sales open November 1, 2026.",
      "url": "https://pintasticnewengland.com/",
      "value": "2026-11-01",
-     "verified_at": "2026-12-09T09:00:00Z"
+     "verified_at": "2026-12-10T09:00:00Z"
     }
    },
    "rejected": []
@@ -529,6 +549,11 @@
      "verified_at": "2026-12-05T09:00:00Z"
     }
    },
+   "rejected": []
+  },
+  "sfge": {
+   "checked_at": "2026-12-10T09:00:00Z",
+   "fields": {},
    "rejected": []
   },
   "slovenia": {
@@ -559,7 +584,7 @@
    "rejected": []
   },
   "sss": {
-   "checked_at": "2026-12-09T09:00:00Z",
+   "checked_at": "2026-12-10T09:00:00Z",
    "fields": {},
    "rejected": []
   },
@@ -569,7 +594,7 @@
    "rejected": []
   },
   "tpf": {
-   "checked_at": "2026-12-08T09:00:00Z",
+   "checked_at": "2026-12-10T09:00:00Z",
    "fields": {
     "reg_status": {
      "field": "reg_status",
@@ -577,7 +602,7 @@
      "quote": "you can still register on our wait list to fill any cancellations",
      "url": "https://texaspinball.com/tournaments/",
      "value": "waitlist",
-     "verified_at": "2026-12-08T09:00:00Z"
+     "verified_at": "2026-12-10T09:00:00Z"
     },
     "reg_url": {
      "field": "reg_url",
@@ -585,7 +610,7 @@
      "quote": "Purchase Ticket <https://texaspinball.com/store/#Tickets>",
      "url": "https://texaspinball.com/tournaments/",
      "value": "https://texaspinball.com/store/#Tickets",
-     "verified_at": "2026-12-08T09:00:00Z"
+     "verified_at": "2026-12-10T09:00:00Z"
     }
    },
    "rejected": []
@@ -605,15 +630,48 @@
    "rejected": []
   },
   "yegpin": {
-   "checked_at": "2026-12-05T09:00:00Z",
+   "checked_at": "2026-12-10T09:00:00Z",
    "fields": {
-    "headline": {
-     "field": "headline",
-     "first_seen_at": "2026-11-20T00:35:34+00:00",
-     "quote": "WE ARE WORKING ON WEBSITE UPDATES IN ANTICIPATION FOR THE NEXT SHOW. STAY TUNED!!!",
+    "event_end": {
+     "field": "event_end",
+     "first_seen_at": "2026-12-10T09:00:00Z",
+     "quote": "May 20th – 23th, 2027",
      "url": "https://www.yegpin.com/",
-     "value": "WE ARE WORKING ON WEBSITE UPDATES IN ANTICIPATION FOR THE NEXT SHOW. STAY TUNED!!!",
-     "verified_at": "2026-12-05T09:00:00Z"
+     "value": "2027-05-23",
+     "verified_at": "2026-12-10T09:00:00Z"
+    },
+    "event_start": {
+     "field": "event_start",
+     "first_seen_at": "2026-12-10T09:00:00Z",
+     "quote": "May 20th – 23th, 2027",
+     "url": "https://www.yegpin.com/",
+     "value": "2027-05-20",
+     "verified_at": "2026-12-10T09:00:00Z"
+    },
+    "reg_opens": {
+     "field": "reg_opens",
+     "first_seen_at": "2026-12-10T09:00:00Z",
+     "quote": "Tournament tickets will be for public sale starting at noon MST on January 12, 2027.",
+     "tz": "America/Edmonton",
+     "url": "https://www.yegpin.com/",
+     "value": "2027-01-12T12:00",
+     "verified_at": "2026-12-10T09:00:00Z"
+    },
+    "reg_status": {
+     "field": "reg_status",
+     "first_seen_at": "2026-12-10T09:00:00Z",
+     "quote": "Tournament tickets will be for public sale starting at noon MST on January 12, 2027.",
+     "url": "https://www.yegpin.com/",
+     "value": "not_open",
+     "verified_at": "2026-12-10T09:00:00Z"
+    },
+    "reg_url": {
+     "field": "reg_url",
+     "first_seen_at": "2026-12-10T09:00:00Z",
+     "quote": "GET TICKETS <https://buytickets.at/diehardpinballleague/2507651>",
+     "url": "https://www.yegpin.com/",
+     "value": "https://buytickets.at/diehardpinballleague/2507651",
+     "verified_at": "2026-12-10T09:00:00Z"
     }
    },
    "rejected": []
@@ -649,5 +707,5 @@
    "rejected": []
   }
  },
- "verified_at": "2026-12-09T08:41:23+00:00"
+ "verified_at": "2026-12-10T08:41:31+00:00"
 }

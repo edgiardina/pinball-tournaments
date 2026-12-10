@@ -1,17 +1,17 @@
 {
  "event_id": "pintastic",
- "checked_at": "2026-12-09T09:00:00Z",
+ "checked_at": "2026-12-10T09:00:00Z",
  "claims": [
   {
    "field": "event_start",
    "value": "2027-04-08",
-   "quote": "April 8\u201311, 2027",
+   "quote": "April 8–11, 2027",
    "url": "https://pintasticnewengland.com/"
   },
   {
    "field": "event_end",
    "value": "2027-04-11",
-   "quote": "April 8\u201311, 2027",
+   "quote": "April 8–11, 2027",
    "url": "https://pintasticnewengland.com/"
   },
   {

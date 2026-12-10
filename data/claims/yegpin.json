@@ -1,11 +1,36 @@
 {
  "event_id": "yegpin",
- "checked_at": "2026-12-05T09:00:00Z",
+ "checked_at": "2026-12-10T09:00:00Z",
  "claims": [
   {
-   "field": "headline",
-   "value": "WE ARE WORKING ON WEBSITE UPDATES IN ANTICIPATION FOR THE NEXT SHOW. STAY TUNED!!!",
-   "quote": "WE ARE WORKING ON WEBSITE UPDATES IN ANTICIPATION FOR THE NEXT SHOW. STAY TUNED!!!",
+   "field": "event_start",
+   "value": "2027-05-20",
+   "quote": "May 20th – 23th, 2027",
+   "url": "https://www.yegpin.com/"
+  },
+  {
+   "field": "event_end",
+   "value": "2027-05-23",
+   "quote": "May 20th – 23th, 2027",
+   "url": "https://www.yegpin.com/"
+  },
+  {
+   "field": "reg_opens",
+   "value": "2027-01-12T12:00",
+   "tz": "America/Edmonton",
+   "quote": "Tournament tickets will be for public sale starting at noon MST on January 12, 2027.",
+   "url": "https://www.yegpin.com/"
+  },
+  {
+   "field": "reg_status",
+   "value": "not_open",
+   "quote": "Tournament tickets will be for public sale starting at noon MST on January 12, 2027.",
+   "url": "https://www.yegpin.com/"
+  },
+  {
+   "field": "reg_url",
+   "value": "https://buytickets.at/diehardpinballleague/2507651",
+   "quote": "GET TICKETS <https://buytickets.at/diehardpinballleague/2507651>",
    "url": "https://www.yegpin.com/"
   }
  ]
