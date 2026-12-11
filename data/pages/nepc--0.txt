@@ -1,69 +1,135 @@
-Skip to the content
+Skip to main content
 
-<https://portcitypin.com/> Port City Pinball
+Port City Pinball
+A nonprofit pinball club built for competition, community, and education.
 
-Menu
+<https://portcitypinball.org/>
 
-Events
+Home <https://portcitypinball.org/>
+Membership <https://portcitypinball.org/membership/>
+Events <https://portcitypinball.org/events/>
+Visit <https://portcitypinball.org/visit/>
 
-Calendar <https://portcitypin.com/calendar/>
+About
 
-Women’s Tournament Series <https://portcitypin.com/womens-tournament-series/>
+About Us <https://portcitypinball.org/about/>
+Games <https://portcitypinball.org/games/>
 
-Port City Pinball Tournament Series <https://portcitypin.com/port-city-pinball-tournament-series/>
+Merch <https://port-city-pinball.printify.me/products>
 
-Port City Pinball League <https://portcitypin.com/port-city-pinball-league/>
+Member Login <https://portcitypinball.org/accounts/login/>
 
-Past Events <https://portcitypin.com/past-events/>
+The Seacoast's Pinball Clubhouse.
 
-Location & Directions <https://portcitypin.com/location/>
+Full Members can play during operating hours. Event Members can join us for tournaments, leagues, and other eligible events.
 
-About <https://portcitypin.com/about/>
+Become a Member <https://portcitypinball.org/membership/>
+Upcoming Events <https://portcitypinball.org/events/>
 
-Games <https://portcitypin.com/games/>
+Model
+Full Membership
 
-Close Menu
+Club access during operating hours for $50/month or $500/year.
 
-EventsShow sub menu
+Mission
+Community Nonprofit
 
-Calendar <https://portcitypin.com/calendar/>
+Built to preserve and grow the pinball hobby in the Seacoast.
 
-Women’s Tournament Series <https://portcitypin.com/womens-tournament-series/>
+Hours
+9am-11pm
 
-Port City Pinball Tournament Series <https://portcitypin.com/port-city-pinball-tournament-series/>
+Full Members can visit during operating hours.
 
-Port City Pinball League <https://portcitypin.com/port-city-pinball-league/>
+Access
+Event Membership
 
-Past Events <https://portcitypin.com/past-events/>
+Event Members can attend tournaments, leagues, and other eligible events. A one-time event membership fee and separate event fees may apply.
 
-Location & Directions <https://portcitypin.com/location/>
+How it works
 
-About <https://portcitypin.com/about/>
+Two ways to join. Plenty of ways to play.
 
-Games <https://portcitypin.com/games/>
+Full Membership gives you club access during operating hours for $50 a month or $500 a year.
 
-A pinball arcade hosting tournaments, league,
-open play nights, and private events.
+Event Membership is lifetime for a one-time fee and gives you access to tournaments, leagues, and other eligible events. A separate facility or event fee may apply and may be higher than the fee for Full Members.
 
-Every Tuesday 6pm-11pm
-Every Friday 6pm-11pm
-Every Sunday 1pm-6pm
+Latest from Port City Pinball
 
-$15 entry, all games on free play
+Follow buildout updates, membership announcements, new games, and upcoming events.
 
-Announcement
+Read Updates <https://portcitypinball.org/updates/>
 
-Closed for now until we find a new location…. stay tuned…
+Upcoming Events
 
-Interested in renting a game for your home or business? contact us!
+Tournaments, leagues, and club events
 
-©
-2026 Port City Pinball <https://portcitypin.com/>
+Event Members can attend tournaments, leagues, and other eligible events. The Event Membership is a one time fee; separate facility or event fees may apply.
 
-Powered by WordPress <https://wordpress.org/>
+All events <https://portcitypinball.org/events/>
 
-To the top ↑
+Dec
+12
 
-Up ↑
+Fallout Launch Party
 
-<https://www.facebook.com/sharer.php?u=https://portcitypin.com/>
+Tournament
+10:00 a.m. - 8:00 p.m.
+
+Join us for Port City Pinball's first event at the new location!
+
+View details → <https://portcitypinball.org/events/fallout-launch-party/>
+
+Photo Gallery
+
+Inside Port City Pinball
+
+A rotating look at the space, the games, and the community that makes the club feel alive.
+
+Gallery images coming soon
+
+Upload gallery images in Django admin and they will appear here automatically.
+
+VISIT
+
+A clubhouse for pinball players of all skill levels.
+
+Port City Pinball is a nonprofit club in Greenland, New Hampshire. Full Members can visit during operating hours; Event Members can attend eligible events.
+
+Greenland, New Hampshire
+
+Full Member access during operating hours
+
+Separate Event Membership for eligible events
+
+Guests visit with a Full Member outside events
+
+Plan your visit <https://portcitypinball.org/visit/>
+
+STAY CONNECTED
+
+Get Updates
+
+Join the mailing list for news, membership updates, tournaments, classes, and special events.
+
+Email address
+
+Subscribe
+
+Port City Pinball
+
+Port City Pinball is a member-supported nonprofit pinball club that creates a welcoming home for play, learning, competition, and community.
+
+Visit
+
+437 Portsmouth Ave
+
+Greenland, NH 03840
+
+Member hours: 9am-11pm
+
+Stay Connected
+
+Hear about openings, upcoming tournaments, member news, and community events.
+
+© 2026 Port City Pinball

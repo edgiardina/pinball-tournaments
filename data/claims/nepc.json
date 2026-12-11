@@ -1,12 +1,5 @@
 {
  "event_id": "nepc",
- "checked_at": "2026-12-05T09:00:00Z",
- "claims": [
-  {
-   "field": "headline",
-   "value": "Closed for now until we find a new location\u2026. stay tuned\u2026",
-   "quote": "Closed for now until we find a new location\u2026. stay tuned\u2026",
-   "url": "https://portcitypin.com/"
-  }
- ]
+ "checked_at": "2026-12-11T08:41:55Z",
+ "claims": []
 }
