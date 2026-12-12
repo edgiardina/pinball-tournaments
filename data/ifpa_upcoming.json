@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T00:17:14+00:00",
+ "generated_at": "2026-12-12T02:41:41+00:00",
  "events": {
   "indisc": [
    {
@@ -116,7 +116,56 @@
     "prereg_flag_date": "2027-01-07"
    }
   ],
-  "yegpin": [],
+  "yegpin": [
+   {
+    "ifpa_id": 126234,
+    "name": "2027 YEGPIN Best Card Championships",
+    "division": "Side Tournament",
+    "start": "2027-05-20",
+    "end": "2027-05-23",
+    "city": "Sherwood Park",
+    "stateprov": "AB",
+    "country": "CA",
+    "website": "https://www.yegpin.com/",
+    "prereg_flag_date": "2027-01-12"
+   },
+   {
+    "ifpa_id": 126233,
+    "name": "2027 YEGPIN Classic Charity Championships",
+    "division": "Classics",
+    "start": "2027-05-20",
+    "end": "2027-05-23",
+    "city": "Sherwood Park",
+    "stateprov": "AB",
+    "country": "CA",
+    "website": "https://www.yegpin.com/",
+    "prereg_flag_date": "2027-01-12"
+   },
+   {
+    "ifpa_id": 126232,
+    "name": "2027 YEGPIN Match Play Championship",
+    "division": "Main Tournament",
+    "start": "2027-05-20",
+    "end": "2027-05-22",
+    "city": "Sherwood Park",
+    "stateprov": "AB",
+    "country": "CA",
+    "website": "https://www.yegpin.com/",
+    "prereg_flag_date": "2027-01-12"
+   },
+   {
+    "ifpa_id": 126231,
+    "name": "2027 YEGPIN Women's Match Play Championship",
+    "division": "Womens Division",
+    "start": "2027-05-22",
+    "end": "2027-05-23",
+    "city": "Sherwood Park",
+    "stateprov": "AB",
+    "country": "CA",
+    "website": "https://www.yegpin.com/",
+    "prereg_flag_date": "2027-01-16"
+   }
+  ],
   "starfighters": [],
   "nwpc": [],
   "beast": [],
@@ -369,8 +418,8 @@
    "ifpa_id": 122371
   },
   "yegpin": {
-   "season": 2026,
-   "ifpa_id": 106308
+   "season": 2027,
+   "ifpa_id": 126232
   },
   "zoo": {
    "season": 2026,
