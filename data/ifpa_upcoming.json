@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T02:41:41+00:00",
+ "generated_at": "2026-12-13T01:20:29+00:00",
  "events": {
   "indisc": [
    {
@@ -241,6 +241,174 @@
     "country": "US",
     "website": "https://www.facebook.com/groups/murphys21pinball/",
     "prereg_flag_date": null
+   },
+   {
+    "ifpa_id": 126322,
+    "name": "Murphy's Sun Silverball Showdown Frenzy Wk 2 of 15",
+    "division": "Main Tournament",
+    "start": "2027-01-10",
+    "end": "2027-01-10",
+    "city": "St. Louis",
+    "stateprov": "MO",
+    "country": "US",
+    "website": "https://www.facebook.com/groups/murphys21pinball/",
+    "prereg_flag_date": null
+   },
+   {
+    "ifpa_id": 126311,
+    "name": "Murphy's Sun Silverball Showdown Frenzy Wk 3 of 15",
+    "division": "Main Tournament",
+    "start": "2027-01-17",
+    "end": "2027-01-17",
+    "city": "St. Louis",
+    "stateprov": "MO",
+    "country": "US",
+    "website": "https://www.facebook.com/groups/murphys21pinball/",
+    "prereg_flag_date": null
+   },
+   {
+    "ifpa_id": 126312,
+    "name": "Murphy's Sun Silverball Showdown Frenzy Wk 4 of 15",
+    "division": "Main Tournament",
+    "start": "2027-01-24",
+    "end": "2027-01-24",
+    "city": "St Louis",
+    "stateprov": "MO",
+    "country": "US",
+    "website": "https://www.facebook.com/groups/murphys21pinball/",
+    "prereg_flag_date": null
+   },
+   {
+    "ifpa_id": 126314,
+    "name": "Murphy's Sun Silverball Showdown Frenzy Wk 5 of 15",
+    "division": "Main Tournament",
+    "start": "2027-01-31",
+    "end": "2027-01-31",
+    "city": "St Louis",
+    "stateprov": "MO",
+    "country": "US",
+    "website": "https://www.facebook.com/groups/murphys21pinball/",
+    "prereg_flag_date": null
+   },
+   {
+    "ifpa_id": 126315,
+    "name": "Murphy's Sun Silverball Showdown Frenzy Wk 6 of 15",
+    "division": "Main Tournament",
+    "start": "2027-02-07",
+    "end": "2027-02-07",
+    "city": "St Louis",
+    "stateprov": "MO",
+    "country": "US",
+    "website": "https://www.facebook.com/groups/murphys21pinball/",
+    "prereg_flag_date": null
+   },
+   {
+    "ifpa_id": 126316,
+    "name": "Murphy's Sun Silverball Showdown Frenzy Wk 7 of 15",
+    "division": "Main Tournament",
+    "start": "2027-02-14",
+    "end": "2027-02-14",
+    "city": "St. Louis",
+    "stateprov": "MO",
+    "country": "US",
+    "website": "https://www.facebook.com/groups/murphys21pinball/",
+    "prereg_flag_date": null
+   },
+   {
+    "ifpa_id": 126313,
+    "name": "Murphy's Sun Silverball Showdown Frenzy Wk 8 of 15",
+    "division": "Main Tournament",
+    "start": "2027-02-21",
+    "end": "2027-02-21",
+    "city": "St Louis",
+    "stateprov": "MO",
+    "country": "US",
+    "website": "https://www.facebook.com/groups/murphys21pinball/",
+    "prereg_flag_date": null
+   },
+   {
+    "ifpa_id": 126318,
+    "name": "Murphy's Sun Silverball Showdown Frenzy Wk 9 of 15",
+    "division": "Main Tournament",
+    "start": "2027-02-28",
+    "end": "2027-02-28",
+    "city": "St. Louis",
+    "stateprov": "MO",
+    "country": "US",
+    "website": "https://www.facebook.com/groups/murphys21pinball/",
+    "prereg_flag_date": null
+   },
+   {
+    "ifpa_id": 126319,
+    "name": "Murphy's Sun Silverball Showdown Frenzy 10 of 15",
+    "division": "Main Tournament",
+    "start": "2027-03-07",
+    "end": "2027-03-07",
+    "city": "St Louis",
+    "stateprov": "MO",
+    "country": "US",
+    "website": "https://www.facebook.com/groups/murphys21pinball/",
+    "prereg_flag_date": null
+   },
+   {
+    "ifpa_id": 126320,
+    "name": "Murphy's Sun Silverball Showdown Frenzy 11 of 15",
+    "division": "Main Tournament",
+    "start": "2027-03-14",
+    "end": "2027-03-14",
+    "city": "St Louis",
+    "stateprov": "MO",
+    "country": "US",
+    "website": "https://www.facebook.com/groups/murphys21pinball/",
+    "prereg_flag_date": null
+   },
+   {
+    "ifpa_id": 126321,
+    "name": "Murphy's Sun Silverball Showdown Frenzy 12 of 15",
+    "division": "Main Tournament",
+    "start": "2027-03-21",
+    "end": "2027-03-21",
+    "city": "St Louis",
+    "stateprov": "MO",
+    "country": "US",
+    "website": "https://www.facebook.com/groups/murphys21pinball/",
+    "prereg_flag_date": null
+   },
+   {
+    "ifpa_id": 126323,
+    "name": "Murphy's Sun Silverball Showdown Frenzy 13 of 15",
+    "division": "Main Tournament",
+    "start": "2027-03-28",
+    "end": "2027-03-28",
+    "city": "St Louis",
+    "stateprov": "MO",
+    "country": "US",
+    "website": "https://www.facebook.com/groups/murphys21pinball/",
+    "prereg_flag_date": null
+   },
+   {
+    "ifpa_id": 126317,
+    "name": "Murphy's Sun Silverball Showdown Frenzy 14 of 15",
+    "division": "Main Tournament",
+    "start": "2027-04-04",
+    "end": "2027-04-04",
+    "city": "St. Louis",
+    "stateprov": "MO",
+    "country": "US",
+    "website": "https://www.facebook.com/groups/murphys21pinball/",
+    "prereg_flag_date": null
+   },
+   {
+    "ifpa_id": 126324,
+    "name": "Murphy's Sun Silverball Showdown Frenzy 15 of 15",
+    "division": "Main Tournament",
+    "start": "2027-04-11",
+    "end": "2027-04-11",
+    "city": "St. Louis",
+    "stateprov": "MO",
+    "country": "US",
+    "website": "https://www.facebook.com/groups/murphys21pinball/",
+    "prereg_flag_date": null
    }
   ],
   "stlouis": [],
@@ -259,20 +427,7 @@
   "slovenia": [],
   "auspo": [],
   "pasttimesarcademegamatch": [],
-  "winterbashyearendpinball": [
-   {
-    "ifpa_id": 122371,
-    "name": "Winter Bash 2026 - Year End Pinball Tournament",
-    "division": "Main Tournament",
-    "start": "2026-12-12",
-    "end": "2026-12-13",
-    "city": "Wood River",
-    "stateprov": "IL",
-    "country": "US",
-    "website": "https://www.facebook.com/events/atomic-pinball-arcade/winter-bash-2026-stern-pro-circuit-pinball-tournament/1025864366778217/",
-    "prereg_flag_date": null
-   }
-  ],
+  "winterbashyearendpinball": [],
   "borspinballopen": [],
   "qcsweekendlevel1matchpla": [],
   "obxflippersarcadefallpin": [],
@@ -414,8 +569,8 @@
    "ifpa_id": 118628
   },
   "winterbashyearendpinball": {
-   "season": 2026,
-   "ifpa_id": 122371
+   "season": 2025,
+   "ifpa_id": 103572
   },
   "yegpin": {
    "season": 2027,
