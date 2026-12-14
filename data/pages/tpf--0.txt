@@ -388,6 +388,12 @@ Hayden
 
 104473
 
+Scott
+
+Henderson
+
+6428
+
 Michael
 
 Hew
@@ -409,12 +415,6 @@ Kenyon
 Kemp
 
 922
-
-Trey
-
-Keng
-
-70025
 
 Cross
 
@@ -1226,14 +1226,6 @@ IFPA Number
 
 Preference
 
-Scott
-
-Henderson
-
-6428
-
-Early Group
-
 Cristin
 
 Andrews
@@ -1321,6 +1313,32 @@ Fults
 72107
 
 Earty Group
+
+Tony
+
+Hightower
+
+114087
+
+No Preference
+
+Amanda
+
+Quintanilla
+
+No Preference
+
+Justin
+
+Morello
+
+No Preference
+
+Raulee
+
+Morello
+
+No Preference
 
 Warm-Up Period
 
