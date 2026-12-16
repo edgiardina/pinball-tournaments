@@ -1,7 +1,43 @@
 {
- "generated_at": "2026-12-14T01:07:18+00:00",
+ "generated_at": "2026-12-16T04:30:47+00:00",
  "events": {
   "indisc": [
+   {
+    "ifpa_id": 126587,
+    "name": "Mini INDISC at The Lake",
+    "division": "Main Tournament",
+    "start": "2027-01-14",
+    "end": "2027-01-14",
+    "city": "Riverside",
+    "stateprov": "CA",
+    "country": "US",
+    "website": "http://matchplay.live/mini-insdisc",
+    "prereg_flag_date": null
+   },
+   {
+    "ifpa_id": 126585,
+    "name": "Mini INDISC at The Lake",
+    "division": "Main Tournament",
+    "start": "2027-01-19",
+    "end": "2027-01-19",
+    "city": "Riverside",
+    "stateprov": "CA",
+    "country": "US",
+    "website": "http://matchplay.live/mini-insdisc",
+    "prereg_flag_date": null
+   },
+   {
+    "ifpa_id": 126586,
+    "name": "Mini INDISC at The Lake",
+    "division": "Main Tournament",
+    "start": "2027-01-26",
+    "end": "2027-01-26",
+    "city": "Riverside",
+    "stateprov": "CA",
+    "country": "US",
+    "website": "http://matchplay.live/mini-insdisc",
+    "prereg_flag_date": null
+   },
    {
     "ifpa_id": 118832,
     "name": "It Never Drains in Southern California",
@@ -462,7 +498,20 @@
    }
   ],
   "hikerclassiccup": [],
-  "sweepercitypinballchampi": [],
+  "sweepercitypinballchampi": [
+   {
+    "ifpa_id": 126631,
+    "name": "Sweeper City Pinball Championships",
+    "division": "Main Tournament",
+    "start": "2027-07-01",
+    "end": "2027-07-04",
+    "city": "North Canton",
+    "stateprov": "OH",
+    "country": "US",
+    "website": "https://docs.google.com/document/d/118b-FF5JY2dhrD8Nwk72SN9lDq_10X-LhrJiQ2_x7QA/edit?usp=sharing",
+    "prereg_flag_date": null
+   }
+  ],
   "concordopen": [],
   "southeastflipperfestival": [],
   "eastanglianpinballopen": [
