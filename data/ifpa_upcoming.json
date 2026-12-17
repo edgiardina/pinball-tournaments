@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-16T04:30:47+00:00",
+ "generated_at": "2026-12-17T08:37:41+00:00",
  "events": {
   "indisc": [
    {
     "ifpa_id": 126587,
     "name": "Mini INDISC at The Lake",
     "division": "Main Tournament",
-    "start": "2027-01-14",
+    "start": "2027-01-12",
     "end": "2027-01-14",
     "city": "Riverside",
     "stateprov": "CA",
