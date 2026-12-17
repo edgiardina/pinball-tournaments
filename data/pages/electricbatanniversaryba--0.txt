@@ -13,9 +13,6 @@ Pinball List
 Tournament Calendar
 <https://www.electricbatarcade.com/tournament-dates>
 
-Shop
-<https://www.electricbatarcade.com/shop>
-
 Podcast
 <https://www.electricbatarcade.com/podcast>
 
@@ -44,9 +41,6 @@ Pinball List
 
 Tournament Calendar
 <https://www.electricbatarcade.com/tournament-dates>
-
-Shop
-<https://www.electricbatarcade.com/shop>
 
 Podcast
 <https://www.electricbatarcade.com/podcast>
@@ -79,10 +73,6 @@ Pinball List
 Tournament Calendar
 
 <https://www.electricbatarcade.com/tournament-dates>
-
-Shop
-
-<https://www.electricbatarcade.com/shop>
 
 Podcast
 

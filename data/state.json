@@ -95,7 +95,7 @@
    "rejected": []
   },
   "auspo": {
-   "checked_at": "2026-12-16T08:50:00Z",
+   "checked_at": "2026-12-17T08:50:00Z",
    "fields": {},
    "rejected": []
   },
@@ -143,6 +143,11 @@
    },
    "rejected": []
   },
+  "borspinballopen": {
+   "checked_at": "2026-12-17T08:50:00Z",
+   "fields": {},
+   "rejected": []
+  },
   "bpac": {
    "checked_at": "2026-12-13T08:50:00Z",
    "fields": {},
@@ -159,12 +164,17 @@
    "rejected": []
   },
   "cleveland": {
-   "checked_at": "2026-12-09T09:00:00Z",
+   "checked_at": "2026-12-17T08:50:00Z",
+   "fields": {},
+   "rejected": []
+  },
+  "concordopen": {
+   "checked_at": "2026-12-17T08:50:00Z",
    "fields": {},
    "rejected": []
   },
   "d82spc": {
-   "checked_at": "2026-12-16T08:50:00Z",
+   "checked_at": "2026-12-17T08:50:00Z",
    "fields": {},
    "rejected": []
   },
@@ -179,7 +189,17 @@
    "rejected": []
   },
   "electricbatanniversaryba": {
-   "checked_at": "2026-12-15T08:45:00Z",
+   "checked_at": "2026-12-17T08:50:00Z",
+   "fields": {},
+   "rejected": []
+  },
+  "emeraldcitycup": {
+   "checked_at": "2026-12-17T08:50:00Z",
+   "fields": {},
+   "rejected": []
+  },
+  "epc": {
+   "checked_at": "2026-12-17T08:50:00Z",
    "fields": {},
    "rejected": []
   },
@@ -220,6 +240,21 @@
    "fields": {},
    "rejected": []
   },
+  "frenchmasters": {
+   "checked_at": "2026-12-17T08:50:00Z",
+   "fields": {},
+   "rejected": []
+  },
+  "gpm": {
+   "checked_at": "2026-12-17T08:50:00Z",
+   "fields": {},
+   "rejected": []
+  },
+  "gpo": {
+   "checked_at": "2026-12-17T08:50:00Z",
+   "fields": {},
+   "rejected": []
+  },
   "gspf": {
    "checked_at": "2026-12-13T08:50:00Z",
    "fields": {
@@ -240,6 +275,11 @@
      "verified_at": "2026-12-13T08:50:00Z"
     }
    },
+   "rejected": []
+  },
+  "hikerclassiccup": {
+   "checked_at": "2026-12-17T08:50:00Z",
+   "fields": {},
    "rejected": []
   },
   "hpo": {
@@ -312,6 +352,16 @@
    "fields": {},
    "rejected": []
   },
+  "lpa": {
+   "checked_at": "2026-12-17T08:50:00Z",
+   "fields": {},
+   "rejected": []
+  },
+  "midatlantic": {
+   "checked_at": "2026-12-17T08:50:00Z",
+   "fields": {},
+   "rejected": []
+  },
   "nepc": {
    "checked_at": "2026-12-15T08:45:00Z",
    "fields": {},
@@ -374,6 +424,11 @@
    },
    "rejected": []
   },
+  "obxflippersarcadefallpin": {
+   "checked_at": "2026-12-17T08:50:00Z",
+   "fields": {},
+   "rejected": []
+  },
   "papa": {
    "checked_at": "2026-12-13T08:50:00Z",
    "fields": {
@@ -423,7 +478,7 @@
    "rejected": []
   },
   "pinmasters": {
-   "checked_at": "2026-12-16T08:50:00Z",
+   "checked_at": "2026-12-17T08:50:00Z",
    "fields": {
     "event_end": {
      "field": "event_end",
@@ -431,7 +486,7 @@
      "quote": "scheduled for March 5-7, 2027 at Tilt Amusements",
      "url": "https://www.ifpapinball.com/tournament_pages/pinmasters/",
      "value": "2027-03-07",
-     "verified_at": "2026-12-16T08:50:00Z"
+     "verified_at": "2026-12-17T08:50:00Z"
     },
     "event_start": {
      "field": "event_start",
@@ -439,7 +494,7 @@
      "quote": "scheduled for March 5-7, 2027 at Tilt Amusements",
      "url": "https://www.ifpapinball.com/tournament_pages/pinmasters/",
      "value": "2027-03-05",
-     "verified_at": "2026-12-16T08:50:00Z"
+     "verified_at": "2026-12-17T08:50:00Z"
     },
     "player_cap": {
      "field": "player_cap",
@@ -447,7 +502,7 @@
      "quote": "limited to 144 players",
      "url": "https://www.ifpapinball.com/2027-ifpa-pin-masters-world-pin-golf-championships-registration-scheduled-for-january-2nd/",
      "value": 144,
-     "verified_at": "2026-12-16T08:50:00Z"
+     "verified_at": "2026-12-17T08:50:00Z"
     },
     "reg_opens": {
      "field": "reg_opens",
@@ -456,7 +511,7 @@
      "tz": "America/Chicago",
      "url": "https://www.ifpapinball.com/2027-ifpa-pin-masters-world-pin-golf-championships-registration-scheduled-for-january-2nd/",
      "value": "2027-01-02T10:00",
-     "verified_at": "2026-12-16T08:50:00Z"
+     "verified_at": "2026-12-17T08:50:00Z"
     },
     "reg_status": {
      "field": "reg_status",
@@ -464,7 +519,7 @@
      "quote": "Registration will open on Saturday, January 2nd at 10:00 AM CST.",
      "url": "https://www.ifpapinball.com/2027-ifpa-pin-masters-world-pin-golf-championships-registration-scheduled-for-january-2nd/",
      "value": "not_open",
-     "verified_at": "2026-12-16T08:50:00Z"
+     "verified_at": "2026-12-17T08:50:00Z"
     }
    },
    "rejected": []
@@ -566,18 +621,33 @@
    },
    "rejected": []
   },
+  "southeastflipperfestival": {
+   "checked_at": "2026-12-17T08:50:00Z",
+   "fields": {},
+   "rejected": []
+  },
   "spacecity": {
    "checked_at": "2026-12-13T08:50:00Z",
    "fields": {},
    "rejected": []
   },
   "sss": {
-   "checked_at": "2026-12-16T08:50:00Z",
+   "checked_at": "2026-12-17T08:50:00Z",
    "fields": {},
    "rejected": []
   },
   "starfighters": {
    "checked_at": "2026-12-13T08:50:00Z",
+   "fields": {},
+   "rejected": []
+  },
+  "stlouis": {
+   "checked_at": "2026-12-17T08:50:00Z",
+   "fields": {},
+   "rejected": []
+  },
+  "sweepercitypinballchampi": {
+   "checked_at": "2026-12-17T08:50:00Z",
    "fields": {},
    "rejected": []
   },
@@ -617,8 +687,13 @@
    },
    "rejected": []
   },
+  "winterbashyearendpinball": {
+   "checked_at": "2026-12-17T08:50:00Z",
+   "fields": {},
+   "rejected": []
+  },
   "yegpin": {
-   "checked_at": "2026-12-16T08:50:00Z",
+   "checked_at": "2026-12-17T08:50:00Z",
    "fields": {
     "event_end": {
      "field": "event_end",
@@ -626,7 +701,7 @@
      "quote": "May 20th – 23th, 2027",
      "url": "https://www.yegpin.com/",
      "value": "2027-05-23",
-     "verified_at": "2026-12-16T08:50:00Z"
+     "verified_at": "2026-12-17T08:50:00Z"
     },
     "event_start": {
      "field": "event_start",
@@ -634,7 +709,7 @@
      "quote": "May 20th – 23th, 2027",
      "url": "https://www.yegpin.com/",
      "value": "2027-05-20",
-     "verified_at": "2026-12-16T08:50:00Z"
+     "verified_at": "2026-12-17T08:50:00Z"
     },
     "reg_opens": {
      "field": "reg_opens",
@@ -643,7 +718,7 @@
      "tz": "America/Edmonton",
      "url": "https://www.yegpin.com/",
      "value": "2027-01-12T12:00",
-     "verified_at": "2026-12-16T08:50:00Z"
+     "verified_at": "2026-12-17T08:50:00Z"
     },
     "reg_status": {
      "field": "reg_status",
@@ -651,7 +726,7 @@
      "quote": "Tournament tickets will be for public sale starting at noon MST on January 12, 2027.",
      "url": "https://www.yegpin.com/",
      "value": "not_open",
-     "verified_at": "2026-12-16T08:50:00Z"
+     "verified_at": "2026-12-17T08:50:00Z"
     },
     "reg_url": {
      "field": "reg_url",
@@ -659,7 +734,7 @@
      "quote": "GET TICKETS <https://buytickets.at/diehardpinballleague/2507651>",
      "url": "https://www.yegpin.com/",
      "value": "https://buytickets.at/diehardpinballleague/2507651",
-     "verified_at": "2026-12-16T08:50:00Z"
+     "verified_at": "2026-12-17T08:50:00Z"
     }
    },
    "rejected": []
@@ -695,5 +770,5 @@
    "rejected": []
   }
  },
- "verified_at": "2026-12-16T08:37:20+00:00"
+ "verified_at": "2026-12-17T08:36:54+00:00"
 }

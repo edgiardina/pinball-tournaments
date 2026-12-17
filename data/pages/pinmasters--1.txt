@@ -1,12 +1,12 @@
 <https://www.ifpapinball.com/>
 
-<http://pinshades.me/>
+<https://Pinventory.app>
 
-<https://fortwaynepinball.com/>
+<https://www.gameroomguys.com/games/pinball>
 
-<https://sternpinball.com/game/metallica-remastered/>
+<https://sternpinball.com/game/foo-fighters/>
 
-<https://undertheglasspinball.com/>
+<https://www.paledbulb.com/collections/gaming-machine-led?utm_source=ifpa&utm_medium=banner&utm_campaign=promotion>
 
 <https://www.paledbulb.com/collections/gaming-machine-led?utm_source=ifpa&utm_medium=banner&utm_campaign=promotion>
 
@@ -90,53 +90,65 @@ IFPA - Silverball Swag <https://silverballswag.com/collections/ifpa>
 
 World Championship
 
+IFPA World Championships
+
+1990s
+
+IFPA1 (1991) <https://www.ifpapinball.com/world-championships/ifpa1/>
+
+IFPA2 (1992) <https://www.ifpapinball.com/world-championships/ifpa2/>
+
+IFPA3 (1993) <https://www.ifpapinball.com/world-championships/ifpa3/>
+
+IFPA4 (1994) <https://www.ifpapinball.com/world-championships/ifpa4/>
+
+2000-2009
+
+IFPA5 (2008) <https://www.ifpapinball.com/ifpa5/>
+
+IFPA6 (2009) <https://www.ifpapinball.com/ifpa6/>
+
+2010-2019
+
+IFPA7 (2010) <https://www.ifpapinball.com/ifpa7/>
+
+IFPA8 (2011) <https://www.ifpapinball.com/ifpa8/>
+
+IFPA9 (2012) <https://www.ifpapinball.com/ifpa9/>
+
+IFPA10 (2013) <https://www.ifpapinball.com/ifpa10/>
+
+IFPA11 (2014) <https://www.ifpapinball.com/ifpa11/>
+
+IFPA12 (2015) <https://www.ifpapinball.com/ifpa12/>
+
+IFPA13 (2016) <https://www.ifpapinball.com/ifpa13/>
+
+IFPA14 (2017) <https://www.ifpapinball.com/ifpa14/>
+
+IFPA15 (2018) <https://www.ifpapinball.com/ifpa15/>
+
+IFPA16 (2019) <https://www.ifpapinball.com/ifpa16/>
+
+2020-Now
+
+IFPA17 (2022) <https://www.ifpapinball.com/ifpa17/>
+
+IFPA18 (2023) <https://www.ifpapinball.com/ifpa18/>
+
+IFPA19 (2024) <https://www.ifpapinball.com/ifpa19/>
+
+IFPA20 (2025) <https://www.ifpapinball.com/ifpa20/>
+
+IFPA21 (2026) <https://www.ifpapinball.com/ifpa21/>
+
+IFPA22 (2027) <https://www.ifpapinball.com/ifpa22/>
+
 THE OPEN <https://www.ifpapinball.com/theopen/>
 
 IFPA-D1 World Digital Pinball Championship <https://www.ifpapinball.com/ifpa-d1/>
 
-IFPA22 (2027) <https://www.ifpapinball.com/ifpa22/>
-
-IFPA21 (2026) <https://www.ifpapinball.com/ifpa21/>
-
-IFPA20 (2025) <https://www.ifpapinball.com/ifpa20/>
-
-IFPA19 (2024) <https://www.ifpapinball.com/ifpa19/>
-
-IFPA18 (2023) <https://www.ifpapinball.com/ifpa18/>
-
-IFPA17 (2022) <https://www.ifpapinball.com/ifpa17/>
-
-IFPA16 (2019) <https://www.ifpapinball.com/ifpa16/>
-
-IFPA15 (2018) <https://www.ifpapinball.com/ifpa15/>
-
-IFPA14 (2017) <https://www.ifpapinball.com/ifpa14/>
-
-IFPA13 (2016) <https://www.ifpapinball.com/ifpa13/>
-
-IFPA12 (2015) <https://www.ifpapinball.com/ifpa12/>
-
-IFPA11 (2014) <https://www.ifpapinball.com/ifpa11/>
-
-IFPA10 (2013) <https://www.ifpapinball.com/ifpa10/>
-
-IFPA9 (2012) <https://www.ifpapinball.com/ifpa9/>
-
-IFPA8 (2011) <https://www.ifpapinball.com/ifpa8/>
-
-IFPA7 (2010) <https://www.ifpapinball.com/ifpa7/>
-
-IFPA6 (2009) <https://www.ifpapinball.com/ifpa6/>
-
-IFPA5 (2008) <https://www.ifpapinball.com/ifpa5/>
-
-IFPA4 (1994) <https://www.ifpapinball.com/world-championships/ifpa4/>
-
-IFPA3 (1993) <https://www.ifpapinball.com/world-championships/ifpa3/>
-
-IFPA2 (1992) <https://www.ifpapinball.com/world-championships/ifpa2/>
-
-IFPA1 (1991) <https://www.ifpapinball.com/world-championships/ifpa1/>
+IFPA Women's World Championship <https://www.ifpapinball.com/womens/>
 
 Player Stats <https://www.ifpapinball.com/menu/player-stats/>
 
@@ -144,9 +156,9 @@ Championship Series
 
 AUSTRALIA (ACS) <https://www.ifpapinball.com/series/acs/2026/index.php>
 
-AUSTRIA (AUTCS) <https://www.ifpapinball.com/autcs/>
+Europe
 
-CANADA (PCS) <https://www.ifpapinball.com/tournaments/view.php?t=103308>
+AUSTRIA (AUTCS) <https://www.ifpapinball.com/autcs/>
 
 CROATIA (CCS) <https://www.ifpapinball.com/ccs/>
 
@@ -168,8 +180,6 @@ NETHERLANDS (NLCS) <https://www.ifpapinball.com/nlcs/>
 
 NEW ZEALAND (NZCS) <https://www.ifpapinball.com/nzcs/>
 
-NORTH AMERICA (NACS) <https://www.ifpapinball.com/series/nacs/2026/index.php>
-
 NORWAY (NCS) <https://www.ifpapinball.com/ncs/>
 
 SLOVENIA (SLCS) <https://www.ifpapinball.com/slcs/>
@@ -182,15 +192,19 @@ SWITZERLAND (SUICS) <https://www.ifpapinball.com/suics/>
 
 UNITED KINGDOM (UKCS) <https://www.ifpapinball.com/ukcs/>
 
-WOMEN'S CANADA (WPCS) <https://www.ifpapinball.com/tournaments/view.php?t=103310>
-
 WOMEN'S EUROPE (WECS) <https://www.ifpapinball.com/wecs/>
+
+North America
+
+CANADA (PCS) <https://www.ifpapinball.com/tournaments/view.php?t=103308>
+
+NORTH AMERICA (NACS) <https://www.ifpapinball.com/series/nacs/2026/index.php>
+
+WOMEN'S CANADA (WPCS) <https://www.ifpapinball.com/tournaments/view.php?t=103310>
 
 WOMEN'S NORTH AMERICA (WNACS) <https://www.ifpapinball.com/series/wnacs/2026/index.php>
 
 IFPA Pin-Masters <https://www.ifpapinball.com/tournament_pages/pinmasters/>
-
-IFPA Women's World Championship <https://www.ifpapinball.com/womens/>
 
 IFPA Heads-Up Pinball Championship <https://www.ifpapinball.com/headsup/>
 
@@ -308,127 +322,127 @@ Points
 
 Jason Zahler <https://www.ifpapinball.com/player.php?p=11938>
 
-3535.87
+3535.70
 
 2
 
 Zach McCarthy <https://www.ifpapinball.com/player.php?p=8202>
 
-3016.99
+3016.64
 
 3
 
 Arvid Flygare <https://www.ifpapinball.com/player.php?p=49549>
 
-2976.80
+2976.47
 
 4
 
 Viggo Löwgren <https://www.ifpapinball.com/player.php?p=16004>
 
-2920.62
+2920.87
 
 5
 
 Escher Lefkoff <https://www.ifpapinball.com/player.php?p=1605>
 
-2798.50
+2798.23
 
 6
 
 Eric Stone <https://www.ifpapinball.com/player.php?p=90>
 
-2722.02
+2721.66
 
 7
 
 Timber Engelbeen <https://www.ifpapinball.com/player.php?p=9604>
 
-2687.08
+2686.74
 
 8
 
 Raymond Davidson <https://www.ifpapinball.com/player.php?p=2576>
 
-2441.82
+2441.45
 
 9
 
 Gregory Kennedy <https://www.ifpapinball.com/player.php?p=18933>
 
-2438.14
+2437.78
 
 10
 
 Jared August <https://www.ifpapinball.com/player.php?p=10654>
 
-2216.73
+2216.37
 
 11
 
 Daniele Celestino Acciari <https://www.ifpapinball.com/player.php?p=1256>
 
-2203.97
+2203.58
 
 12
 
 Sterling Mitoska <https://www.ifpapinball.com/player.php?p=43171>
 
-2097.01
+2096.61
 
 13
 
 Jack Slovacek <https://www.ifpapinball.com/player.php?p=20479>
 
-2094.37
+2094.84
 
 14
 
 Lukas Ott <https://www.ifpapinball.com/player.php?p=35399>
 
-2024.89
+2051.65
 
 15
 
 Paul Englert <https://www.ifpapinball.com/player.php?p=33082>
 
-1881.72
+1881.33
 
 16
 
 Dante Oliva <https://www.ifpapinball.com/player.php?p=17253>
 
-1874.22
+1873.83
 
 17
 
 Noah Sicard <https://www.ifpapinball.com/player.php?p=109318>
 
-1858.17
+1857.78
 
 18
 
 Luke Nahorniak <https://www.ifpapinball.com/player.php?p=29954>
 
-1794.20
+1793.81
 
 19
 
 Carlos Delaserda <https://www.ifpapinball.com/player.php?p=40612>
 
-1779.72
+1779.33
 
 20
 
 Tim Hansen <https://www.ifpapinball.com/player.php?p=1376>
 
-1746.34
+1761.24
 
 21
 
 Preston Currie <https://www.ifpapinball.com/player.php?p=86367>
 
-1725.09
+1724.68
 
 22
 
@@ -446,13 +460,13 @@ Walt Wood <https://www.ifpapinball.com/player.php?p=7176>
 
 Peter Andersen <https://www.ifpapinball.com/player.php?p=21932>
 
-1667.40
+1655.01
 
 25
 
 Wilfred Johnsen <https://www.ifpapinball.com/player.php?p=94099>
 
-1642.29
+1641.90
 
 Rank
 
@@ -464,73 +478,73 @@ Points
 
 Jane Verwys <https://www.ifpapinball.com/player.php?p=53105>
 
-659.88
+660.12
 
 2
 
 Samantha Bacon <https://www.ifpapinball.com/player.php?p=59655>
 
-634.70
+634.95
 
 3
 
 Emily Reilhan <https://www.ifpapinball.com/player.php?p=16600>
 
-580.01
+580.25
 
 4
 
 Kaylee Campbell <https://www.ifpapinball.com/player.php?p=34416>
 
-571.91
+572.16
 
 5
 
 Leslie Ruckman <https://www.ifpapinball.com/player.php?p=47411>
 
-569.56
+569.80
 
 6
 
 Ashley Weaver <https://www.ifpapinball.com/player.php?p=49083>
 
-532.61
+532.84
 
 7
 
 Stacey Moritz <https://www.ifpapinball.com/player.php?p=19758>
 
-495.13
+495.35
 
 8
 
 Miriam Nadler <https://www.ifpapinball.com/player.php?p=36799>
 
-490.03
+490.27
 
 9
 
 Valencia Kelly <https://www.ifpapinball.com/player.php?p=39067>
 
-472.42
+473.36
 
 10
 
 Stephanie Traub <https://www.ifpapinball.com/player.php?p=48800>
 
-461.75
+461.97
 
 11
 
 Ailsa Riddell <https://www.ifpapinball.com/player.php?p=99758>
 
-456.21
+456.44
 
 12
 
 Deborah Tahlman <https://www.ifpapinball.com/player.php?p=40874>
 
-454.12
+454.34
 
 13
 
@@ -542,13 +556,13 @@ Keri Wing <https://www.ifpapinball.com/player.php?p=20345>
 
 Elyza Brillantes <https://www.ifpapinball.com/player.php?p=90102>
 
-444.31
+444.52
 
 15
 
 Cindy Grote <https://www.ifpapinball.com/player.php?p=42345>
 
-442.99
+443.20
 
 16
 
@@ -572,25 +586,25 @@ Alice Young <https://www.ifpapinball.com/player.php?p=81966>
 
 Ariel Dutton <https://www.ifpapinball.com/player.php?p=82565>
 
-387.90
+388.11
 
 20
 
 Holly Koskinen <https://www.ifpapinball.com/player.php?p=44792>
 
-387.61
+387.80
 
 21
 
 Amanda Fincher <https://www.ifpapinball.com/player.php?p=81902>
 
-380.92
+381.12
 
 22
 
 Cassie Begay <https://www.ifpapinball.com/player.php?p=55350>
 
-369.99
+370.19
 
 23
 
@@ -602,13 +616,13 @@ Candace Selby <https://www.ifpapinball.com/player.php?p=37327>
 
 Anna Wolk <https://www.ifpapinball.com/player.php?p=22248>
 
-359.24
+359.45
 
 25
 
 Mayumi Mae <https://www.ifpapinball.com/player.php?p=91983>
 
-358.29
+358.48
 
 Diamond Sponsors
 
