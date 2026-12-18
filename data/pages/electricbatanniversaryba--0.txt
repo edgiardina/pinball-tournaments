@@ -7,34 +7,8 @@ Skip to Content
 Welcome
 <https://www.electricbatarcade.com/>
 
-Pinball List
-<https://www.electricbatarcade.com/pinball-list>
-
-Tournament Calendar
-<https://www.electricbatarcade.com/tournament-dates>
-
-Podcast
-<https://www.electricbatarcade.com/podcast>
-
-Tools
-<https://www.electricbatarcade.com/tools>
-
-Corporate Parties
-<https://www.electricbatarcade.com/corporate-parties>
-
-Tournament Results <https://companion.electricbatarcade.com/tournaments>
-
-<https://www.electricbatarcade.com/>
-
-<https://www.facebook.com/electricbatarcade>
-
-<https://www.instagram.com/electricbatarcade>
-
-Open Menu
-Close Menu
-
-Welcome
-<https://www.electricbatarcade.com/>
+Shop
+<https://www.electricbatarcade.com/shop>
 
 Pinball List
 <https://www.electricbatarcade.com/pinball-list>
@@ -63,8 +37,44 @@ Open Menu
 Close Menu
 
 Welcome
+<https://www.electricbatarcade.com/>
+
+Shop
+<https://www.electricbatarcade.com/shop>
+
+Pinball List
+<https://www.electricbatarcade.com/pinball-list>
+
+Tournament Calendar
+<https://www.electricbatarcade.com/tournament-dates>
+
+Podcast
+<https://www.electricbatarcade.com/podcast>
+
+Tools
+<https://www.electricbatarcade.com/tools>
+
+Corporate Parties
+<https://www.electricbatarcade.com/corporate-parties>
+
+Tournament Results <https://companion.electricbatarcade.com/tournaments>
 
 <https://www.electricbatarcade.com/>
+
+<https://www.facebook.com/electricbatarcade>
+
+<https://www.instagram.com/electricbatarcade>
+
+Open Menu
+Close Menu
+
+Welcome
+
+<https://www.electricbatarcade.com/>
+
+Shop
+
+<https://www.electricbatarcade.com/shop>
 
 Pinball List
 
