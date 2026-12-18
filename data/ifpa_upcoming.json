@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T08:37:41+00:00",
+ "generated_at": "2026-12-18T15:56:51+00:00",
  "events": {
   "indisc": [
    {
@@ -36,6 +36,18 @@
     "stateprov": "CA",
     "country": "US",
     "website": "http://matchplay.live/mini-insdisc",
+    "prereg_flag_date": null
+   },
+   {
+    "ifpa_id": 126910,
+    "name": "Pre INDISC 2027 MatchPlay @ Captain's Arcade",
+    "division": "Main Tournament",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "city": "Anaheim",
+    "stateprov": "CA",
+    "country": "US",
+    "website": "https://www.facebook.com/captainsarcade",
     "prereg_flag_date": null
    },
    {
