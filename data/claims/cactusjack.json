@@ -1,5 +1,18 @@
 {
  "event_id": "cactusjack",
- "checked_at": "2026-12-13T08:50:00Z",
- "claims": []
+ "checked_at": "2026-12-19T08:40:00Z",
+ "claims": [
+  {
+   "field": "event_start",
+   "value": "2027-04-17",
+   "quote": "April 17-18, 2027",
+   "url": "https://cactusjackssilverballshowdown.com/"
+  },
+  {
+   "field": "event_end",
+   "value": "2027-04-18",
+   "quote": "April 17-18, 2027",
+   "url": "https://cactusjackssilverballshowdown.com/"
+  }
+ ]
 }

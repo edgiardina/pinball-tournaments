@@ -1,17 +1,17 @@
 {
  "event_id": "yegpin",
- "checked_at": "2026-12-18T08:50:00Z",
+ "checked_at": "2026-12-19T08:40:00Z",
  "claims": [
   {
    "field": "event_start",
    "value": "2027-05-20",
-   "quote": "May 20th \u2013 23th, 2027",
+   "quote": "May 20th – 23th, 2027",
    "url": "https://www.yegpin.com/"
   },
   {
    "field": "event_end",
    "value": "2027-05-23",
-   "quote": "May 20th \u2013 23th, 2027",
+   "quote": "May 20th – 23th, 2027",
    "url": "https://www.yegpin.com/"
   },
   {
