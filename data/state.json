@@ -95,7 +95,7 @@
    "rejected": []
   },
   "auspo": {
-   "checked_at": "2026-12-21T08:50:00Z",
+   "checked_at": "2026-12-22T08:50:00Z",
    "fields": {},
    "rejected": []
   },
@@ -154,7 +154,7 @@
    "rejected": []
   },
   "cactusjack": {
-   "checked_at": "2026-12-19T08:40:00Z",
+   "checked_at": "2026-12-22T08:50:00Z",
    "fields": {
     "event_end": {
      "field": "event_end",
@@ -162,7 +162,7 @@
      "quote": "April 17-18, 2027",
      "url": "https://cactusjackssilverballshowdown.com/",
      "value": "2027-04-18",
-     "verified_at": "2026-12-19T08:40:00Z"
+     "verified_at": "2026-12-22T08:50:00Z"
     },
     "event_start": {
      "field": "event_start",
@@ -170,7 +170,7 @@
      "quote": "April 17-18, 2027",
      "url": "https://cactusjackssilverballshowdown.com/",
      "value": "2027-04-17",
-     "verified_at": "2026-12-19T08:40:00Z"
+     "verified_at": "2026-12-22T08:50:00Z"
     }
    },
    "rejected": []
@@ -191,7 +191,7 @@
    "rejected": []
   },
   "d82spc": {
-   "checked_at": "2026-12-21T08:50:00Z",
+   "checked_at": "2026-12-22T08:50:00Z",
    "fields": {},
    "rejected": []
   },
@@ -243,7 +243,7 @@
    "rejected": []
   },
   "finsm": {
-   "checked_at": "2026-12-14T08:50:00Z",
+   "checked_at": "2026-12-22T08:50:00Z",
    "fields": {},
    "rejected": []
   },
@@ -466,7 +466,7 @@
    "rejected": []
   },
   "pinagogo": {
-   "checked_at": "2026-12-14T08:50:00Z",
+   "checked_at": "2026-12-22T08:50:00Z",
    "fields": {},
    "rejected": []
   },
@@ -495,7 +495,7 @@
    "rejected": []
   },
   "pinmasters": {
-   "checked_at": "2026-12-21T08:50:00Z",
+   "checked_at": "2026-12-22T08:50:00Z",
    "fields": {
     "event_end": {
      "field": "event_end",
@@ -503,7 +503,7 @@
      "quote": "scheduled for March 5-7, 2027 at Tilt Amusements",
      "url": "https://www.ifpapinball.com/tournament_pages/pinmasters/",
      "value": "2027-03-07",
-     "verified_at": "2026-12-21T08:50:00Z"
+     "verified_at": "2026-12-22T08:50:00Z"
     },
     "event_start": {
      "field": "event_start",
@@ -511,7 +511,7 @@
      "quote": "scheduled for March 5-7, 2027 at Tilt Amusements",
      "url": "https://www.ifpapinball.com/tournament_pages/pinmasters/",
      "value": "2027-03-05",
-     "verified_at": "2026-12-21T08:50:00Z"
+     "verified_at": "2026-12-22T08:50:00Z"
     },
     "player_cap": {
      "field": "player_cap",
@@ -519,7 +519,7 @@
      "quote": "limited to 144 players",
      "url": "https://www.ifpapinball.com/2027-ifpa-pin-masters-world-pin-golf-championships-registration-scheduled-for-january-2nd/",
      "value": 144,
-     "verified_at": "2026-12-21T08:50:00Z"
+     "verified_at": "2026-12-22T08:50:00Z"
     },
     "reg_opens": {
      "field": "reg_opens",
@@ -528,7 +528,7 @@
      "tz": "America/Chicago",
      "url": "https://www.ifpapinball.com/2027-ifpa-pin-masters-world-pin-golf-championships-registration-scheduled-for-january-2nd/",
      "value": "2027-01-02T10:00",
-     "verified_at": "2026-12-21T08:50:00Z"
+     "verified_at": "2026-12-22T08:50:00Z"
     },
     "reg_status": {
      "field": "reg_status",
@@ -536,7 +536,7 @@
      "quote": "Registration will open on Saturday, January 2nd at 10:00 AM CST.",
      "url": "https://www.ifpapinball.com/2027-ifpa-pin-masters-world-pin-golf-championships-registration-scheduled-for-january-2nd/",
      "value": "not_open",
-     "verified_at": "2026-12-21T08:50:00Z"
+     "verified_at": "2026-12-22T08:50:00Z"
     }
    },
    "rejected": []
@@ -669,7 +669,7 @@
    "rejected": []
   },
   "tpf": {
-   "checked_at": "2026-12-14T08:50:00Z",
+   "checked_at": "2026-12-22T08:50:00Z",
    "fields": {
     "reg_status": {
      "field": "reg_status",
@@ -677,7 +677,7 @@
      "quote": "you can still register on our wait list to fill any cancellations",
      "url": "https://texaspinball.com/tournaments/",
      "value": "waitlist",
-     "verified_at": "2026-12-14T08:50:00Z"
+     "verified_at": "2026-12-22T08:50:00Z"
     },
     "reg_url": {
      "field": "reg_url",
@@ -685,7 +685,7 @@
      "quote": "Purchase Ticket <https://texaspinball.com/store/#Tickets>",
      "url": "https://texaspinball.com/tournaments/",
      "value": "https://texaspinball.com/store/#Tickets",
-     "verified_at": "2026-12-14T08:50:00Z"
+     "verified_at": "2026-12-22T08:50:00Z"
     }
    },
    "rejected": []
@@ -710,7 +710,7 @@
    "rejected": []
   },
   "yegpin": {
-   "checked_at": "2026-12-21T08:50:00Z",
+   "checked_at": "2026-12-22T08:50:00Z",
    "fields": {
     "event_end": {
      "field": "event_end",
@@ -718,7 +718,7 @@
      "quote": "May 20th – 23th, 2027",
      "url": "https://www.yegpin.com/",
      "value": "2027-05-23",
-     "verified_at": "2026-12-21T08:50:00Z"
+     "verified_at": "2026-12-22T08:50:00Z"
     },
     "event_start": {
      "field": "event_start",
@@ -726,7 +726,7 @@
      "quote": "May 20th – 23th, 2027",
      "url": "https://www.yegpin.com/",
      "value": "2027-05-20",
-     "verified_at": "2026-12-21T08:50:00Z"
+     "verified_at": "2026-12-22T08:50:00Z"
     },
     "reg_opens": {
      "field": "reg_opens",
@@ -735,7 +735,7 @@
      "tz": "America/Edmonton",
      "url": "https://www.yegpin.com/",
      "value": "2027-01-12T12:00",
-     "verified_at": "2026-12-21T08:50:00Z"
+     "verified_at": "2026-12-22T08:50:00Z"
     },
     "reg_status": {
      "field": "reg_status",
@@ -743,7 +743,7 @@
      "quote": "Tournament tickets will be for public sale starting at noon MST on January 12, 2027.",
      "url": "https://www.yegpin.com/",
      "value": "not_open",
-     "verified_at": "2026-12-21T08:50:00Z"
+     "verified_at": "2026-12-22T08:50:00Z"
     },
     "reg_url": {
      "field": "reg_url",
@@ -751,7 +751,7 @@
      "quote": "GET TICKETS <https://buytickets.at/diehardpinballleague/2507651>",
      "url": "https://www.yegpin.com/",
      "value": "https://buytickets.at/diehardpinballleague/2507651",
-     "verified_at": "2026-12-21T08:50:00Z"
+     "verified_at": "2026-12-22T08:50:00Z"
     }
    },
    "rejected": []
@@ -787,5 +787,5 @@
    "rejected": []
   }
  },
- "verified_at": "2026-12-21T08:36:46+00:00"
+ "verified_at": "2026-12-22T08:36:55+00:00"
 }

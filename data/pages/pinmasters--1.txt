@@ -1,14 +1,14 @@
 <https://www.ifpapinball.com/>
 
-<https://sternpinball.com/game/elviras-house-of-horrors/>
+<https://store.steampowered.com/app/2328760/Pinball_FX/>
 
-<https://sternpinball.com/game/the-uncanny-x-men/>
+<https://sternpinball.com/game/the-mandalorian/>
 
-<https://sternpinball.com/game/venom/>
+<https://www.ulekstore.com/>
 
-<https://www.ifpapinball.com/flipper-friends-junior-league-is-coming-get-ready/>
+<https://www.ifpapinball.com/ifpa-d1/>
 
-<https://pinball-universe.de/>
+<https://Pinventory.app>
 
 About
 
@@ -322,127 +322,127 @@ Points
 
 Jason Zahler <https://www.ifpapinball.com/player.php?p=11938>
 
-3535.55
+3535.70
 
 2
 
 Zach McCarthy <https://www.ifpapinball.com/player.php?p=8202>
 
-3016.43
+3015.53
 
 3
 
 Arvid Flygare <https://www.ifpapinball.com/player.php?p=49549>
 
-2976.20
+2975.29
 
 4
 
 Viggo Löwgren <https://www.ifpapinball.com/player.php?p=16004>
 
-2921.95
+2921.06
 
 5
 
 Escher Lefkoff <https://www.ifpapinball.com/player.php?p=1605>
 
-2798.44
+2797.83
 
 6
 
 Eric Stone <https://www.ifpapinball.com/player.php?p=90>
 
-2720.69
+2719.70
 
 7
 
 Timber Engelbeen <https://www.ifpapinball.com/player.php?p=9604>
 
-2686.46
+2685.54
 
 8
 
 Raymond Davidson <https://www.ifpapinball.com/player.php?p=2576>
 
-2456.72
+2456.71
 
 9
 
 Gregory Kennedy <https://www.ifpapinball.com/player.php?p=18933>
 
-2439.35
+2441.05
 
 10
 
 Jared August <https://www.ifpapinball.com/player.php?p=10654>
 
-2208.65
+2208.91
 
 11
 
 Daniele Celestino Acciari <https://www.ifpapinball.com/player.php?p=1256>
 
-2203.10
+2202.04
 
 12
 
 Sterling Mitoska <https://www.ifpapinball.com/player.php?p=43171>
 
-2102.26
+2101.20
 
 13
 
 Jack Slovacek <https://www.ifpapinball.com/player.php?p=20479>
 
-2094.33
+2093.26
 
 14
 
 Lukas Ott <https://www.ifpapinball.com/player.php?p=35399>
 
-2057.08
+2056.06
 
 15
 
 Paul Englert <https://www.ifpapinball.com/player.php?p=33082>
 
-1881.01
+1879.94
 
 16
 
 Dante Oliva <https://www.ifpapinball.com/player.php?p=17253>
 
-1873.53
+1872.45
 
 17
 
 Noah Sicard <https://www.ifpapinball.com/player.php?p=109318>
 
-1856.57
+1855.50
 
 18
 
 Luke Nahorniak <https://www.ifpapinball.com/player.php?p=29954>
 
-1792.61
+1791.55
 
 19
 
 Carlos Delaserda <https://www.ifpapinball.com/player.php?p=40612>
 
-1771.42
+1769.85
 
 20
 
 Tim Hansen <https://www.ifpapinball.com/player.php?p=1376>
 
-1756.08
+1755.02
 
 21
 
 Preston Currie <https://www.ifpapinball.com/player.php?p=86367>
 
-1719.52
+1717.44
 
 22
 
@@ -460,13 +460,13 @@ Walt Wood <https://www.ifpapinball.com/player.php?p=7176>
 
 Peter Andersen <https://www.ifpapinball.com/player.php?p=21932>
 
-1653.51
+1652.45
 
 25
 
 Wilfred Johnsen <https://www.ifpapinball.com/player.php?p=94099>
 
-1641.47
+1640.42
 
 Rank
 
@@ -478,73 +478,73 @@ Points
 
 Jane Verwys <https://www.ifpapinball.com/player.php?p=53105>
 
-658.08
+657.99
 
 2
 
 Samantha Bacon <https://www.ifpapinball.com/player.php?p=59655>
 
-632.90
+632.82
 
 3
 
 Emily Reilhan <https://www.ifpapinball.com/player.php?p=16600>
 
-575.53
+575.44
 
 4
 
 Kaylee Campbell <https://www.ifpapinball.com/player.php?p=34416>
 
-570.11
+570.03
 
 5
 
 Leslie Ruckman <https://www.ifpapinball.com/player.php?p=47411>
 
-565.53
+565.44
 
 6
 
 Ashley Weaver <https://www.ifpapinball.com/player.php?p=49083>
 
-534.11
+534.02
 
 7
 
 Miriam Nadler <https://www.ifpapinball.com/player.php?p=36799>
 
-491.23
+491.14
 
 8
 
 Stacey Moritz <https://www.ifpapinball.com/player.php?p=19758>
 
-490.00
+489.92
 
 9
 
 Valencia Kelly <https://www.ifpapinball.com/player.php?p=39067>
 
-471.42
+468.01
 
 10
 
 Stephanie Traub <https://www.ifpapinball.com/player.php?p=48800>
 
-460.17
+460.09
 
 11
 
 Ailsa Riddell <https://www.ifpapinball.com/player.php?p=99758>
 
-454.50
+454.41
 
 12
 
 Deborah Tahlman <https://www.ifpapinball.com/player.php?p=40874>
 
-452.50
+452.42
 
 13
 
@@ -556,13 +556,13 @@ Keri Wing <https://www.ifpapinball.com/player.php?p=20345>
 
 Elyza Brillantes <https://www.ifpapinball.com/player.php?p=90102>
 
-442.12
+442.05
 
 15
 
 Cindy Grote <https://www.ifpapinball.com/player.php?p=42345>
 
-441.41
+441.33
 
 16
 
@@ -580,31 +580,31 @@ Ripley Kalyn Smith <https://www.ifpapinball.com/player.php?p=23117>
 
 Alice Young <https://www.ifpapinball.com/player.php?p=81966>
 
-389.15
+389.07
 
 19
 
 Ariel Dutton <https://www.ifpapinball.com/player.php?p=82565>
 
-386.35
+386.28
 
 20
 
 Holly Koskinen <https://www.ifpapinball.com/player.php?p=44792>
 
-386.18
+386.11
 
 21
 
 Amanda Fincher <https://www.ifpapinball.com/player.php?p=81902>
 
-379.43
+379.36
 
 22
 
 Cassie Begay <https://www.ifpapinball.com/player.php?p=55350>
 
-369.33
+369.26
 
 23
 
@@ -616,13 +616,13 @@ Candace Selby <https://www.ifpapinball.com/player.php?p=37327>
 
 Anna Wolk <https://www.ifpapinball.com/player.php?p=22248>
 
-360.05
+359.97
 
 25
 
 Mayumi Mae <https://www.ifpapinball.com/player.php?p=91983>
 
-356.90
+356.83
 
 Diamond Sponsors
 
