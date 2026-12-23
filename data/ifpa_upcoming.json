@@ -1,19 +1,7 @@
 {
- "generated_at": "2026-12-18T15:56:51+00:00",
+ "generated_at": "2026-12-23T08:38:00+00:00",
  "events": {
   "indisc": [
-   {
-    "ifpa_id": 126587,
-    "name": "Mini INDISC at The Lake",
-    "division": "Main Tournament",
-    "start": "2027-01-12",
-    "end": "2027-01-14",
-    "city": "Riverside",
-    "stateprov": "CA",
-    "country": "US",
-    "website": "http://matchplay.live/mini-insdisc",
-    "prereg_flag_date": null
-   },
    {
     "ifpa_id": 126585,
     "name": "Mini INDISC at The Lake",
@@ -457,6 +445,18 @@
     "country": "US",
     "website": "https://www.facebook.com/groups/murphys21pinball/",
     "prereg_flag_date": null
+   },
+   {
+    "ifpa_id": 127319,
+    "name": "Cactus Jack's Silverball Showdown 2027",
+    "division": "Main Tournament",
+    "start": "2027-04-17",
+    "end": "2027-04-18",
+    "city": "Oklahoma City",
+    "stateprov": "OK",
+    "country": "US",
+    "website": "https://cactusjackssilverballshowdown.com/",
+    "prereg_flag_date": "2027-01-27"
    }
   ],
   "stlouis": [],
