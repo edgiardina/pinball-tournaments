@@ -1,6 +1,6 @@
 {
  "event_id": "apf",
- "checked_at": "2026-12-16T08:50:00Z",
+ "checked_at": "2026-12-23T08:50:00Z",
  "claims": [
   {
    "field": "event_start",
@@ -15,9 +15,15 @@
    "url": "https://www.pinball-festival.at/"
   },
   {
-   "field": "headline",
-   "value": "Weitere Informationen zur Anmeldung folgen in Kürze.",
-   "quote": "Weitere Informationen zur Anmeldung folgen in Kürze.",
+   "field": "reg_opens",
+   "value": "2027-01-21",
+   "quote": "Ab dem 21. Januar 2027 könnt ihr eure Tickets für das Austrian Pinball Masters 2027 kaufen und euch für die Turniere anmelden.",
+   "url": "https://www.pinball-festival.at/"
+  },
+  {
+   "field": "reg_status",
+   "value": "not_open",
+   "quote": "Ab dem 21. Januar 2027 könnt ihr eure Tickets für das Austrian Pinball Masters 2027 kaufen und euch für die Turniere anmelden.",
    "url": "https://www.pinball-festival.at/"
   }
  ]

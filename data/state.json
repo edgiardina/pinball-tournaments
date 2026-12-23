@@ -1,7 +1,7 @@
 {
  "events": {
   "abileneshowdown": {
-   "checked_at": "2026-12-15T08:45:00Z",
+   "checked_at": "2026-12-23T08:50:00Z",
    "fields": {
     "event_end": {
      "field": "event_end",
@@ -9,7 +9,7 @@
      "quote": "NATIONAL Thursday February 25, 2027 through Sunday February 28, 2027",
      "url": "https://sites.google.com/view/dfwpinballleague",
      "value": "2027-02-28",
-     "verified_at": "2026-12-15T08:45:00Z"
+     "verified_at": "2026-12-23T08:50:00Z"
     },
     "event_start": {
      "field": "event_start",
@@ -17,7 +17,7 @@
      "quote": "NATIONAL Thursday February 25, 2027 through Sunday February 28, 2027",
      "url": "https://sites.google.com/view/dfwpinballleague",
      "value": "2027-02-25",
-     "verified_at": "2026-12-15T08:45:00Z"
+     "verified_at": "2026-12-23T08:50:00Z"
     },
     "player_cap": {
      "field": "player_cap",
@@ -25,7 +25,7 @@
      "quote": "Limited to 160 Players",
      "url": "https://sites.google.com/view/dfwpinballleague",
      "value": 160,
-     "verified_at": "2026-12-15T08:45:00Z"
+     "verified_at": "2026-12-23T08:50:00Z"
     },
     "reg_opens": {
      "field": "reg_opens",
@@ -34,7 +34,7 @@
      "tz": "America/Chicago",
      "url": "https://sites.google.com/view/dfwpinballleague",
      "value": "2027-01-05T19:00",
-     "verified_at": "2026-12-15T08:45:00Z"
+     "verified_at": "2026-12-23T08:50:00Z"
     },
     "reg_status": {
      "field": "reg_status",
@@ -42,7 +42,7 @@
      "quote": "Registration opens TUESDAY JANUARY 5, 2027 at 7:00 PM",
      "url": "https://sites.google.com/view/dfwpinballleague",
      "value": "not_open",
-     "verified_at": "2026-12-15T08:45:00Z"
+     "verified_at": "2026-12-23T08:50:00Z"
     },
     "reg_url": {
      "field": "reg_url",
@@ -50,13 +50,13 @@
      "quote": "https://www.eventbrite.com/e/the-5th-annual-abilene-showdown-main-event-tickets-2004689579497",
      "url": "https://sites.google.com/view/dfwpinballleague",
      "value": "https://www.eventbrite.com/e/the-5th-annual-abilene-showdown-main-event-tickets-2004689579497",
-     "verified_at": "2026-12-15T08:45:00Z"
+     "verified_at": "2026-12-23T08:50:00Z"
     }
    },
    "rejected": []
   },
   "apf": {
-   "checked_at": "2026-12-16T08:50:00Z",
+   "checked_at": "2026-12-23T08:50:00Z",
    "fields": {
     "event_end": {
      "field": "event_end",
@@ -64,7 +64,7 @@
      "quote": "27.-30. Mai 2027",
      "url": "https://www.pinball-festival.at/",
      "value": "2027-05-30",
-     "verified_at": "2026-12-16T08:50:00Z"
+     "verified_at": "2026-12-23T08:50:00Z"
     },
     "event_start": {
      "field": "event_start",
@@ -72,19 +72,23 @@
      "quote": "27.-30. Mai 2027",
      "url": "https://www.pinball-festival.at/",
      "value": "2027-05-27",
-     "verified_at": "2026-12-16T08:50:00Z"
+     "verified_at": "2026-12-23T08:50:00Z"
     },
-    "headline": {
-     "field": "headline",
-     "first_seen_at": "2026-11-21T10:00:00Z",
-     "previous": {
-      "replaced_at": "2026-11-21T10:00:00Z",
-      "value": "Information about tournaments, machines, exhibitors, programme, tickets, travel and accommodation will be available soon."
-     },
-     "quote": "Weitere Informationen zur Anmeldung folgen in Kürze.",
+    "reg_opens": {
+     "field": "reg_opens",
+     "first_seen_at": "2026-12-23T08:50:00Z",
+     "quote": "Ab dem 21. Januar 2027 könnt ihr eure Tickets für das Austrian Pinball Masters 2027 kaufen und euch für die Turniere anmelden.",
      "url": "https://www.pinball-festival.at/",
-     "value": "Weitere Informationen zur Anmeldung folgen in Kürze.",
-     "verified_at": "2026-12-16T08:50:00Z"
+     "value": "2027-01-21",
+     "verified_at": "2026-12-23T08:50:00Z"
+    },
+    "reg_status": {
+     "field": "reg_status",
+     "first_seen_at": "2026-12-23T08:50:00Z",
+     "quote": "Ab dem 21. Januar 2027 könnt ihr eure Tickets für das Austrian Pinball Masters 2027 kaufen und euch für die Turniere anmelden.",
+     "url": "https://www.pinball-festival.at/",
+     "value": "not_open",
+     "verified_at": "2026-12-23T08:50:00Z"
     }
    },
    "rejected": []
@@ -95,7 +99,7 @@
    "rejected": []
   },
   "auspo": {
-   "checked_at": "2026-12-22T08:50:00Z",
+   "checked_at": "2026-12-23T08:50:00Z",
    "fields": {},
    "rejected": []
   },
@@ -154,7 +158,7 @@
    "rejected": []
   },
   "cactusjack": {
-   "checked_at": "2026-12-22T08:50:00Z",
+   "checked_at": "2026-12-23T08:50:00Z",
    "fields": {
     "event_end": {
      "field": "event_end",
@@ -162,7 +166,7 @@
      "quote": "April 17-18, 2027",
      "url": "https://cactusjackssilverballshowdown.com/",
      "value": "2027-04-18",
-     "verified_at": "2026-12-22T08:50:00Z"
+     "verified_at": "2026-12-23T08:50:00Z"
     },
     "event_start": {
      "field": "event_start",
@@ -170,7 +174,7 @@
      "quote": "April 17-18, 2027",
      "url": "https://cactusjackssilverballshowdown.com/",
      "value": "2027-04-17",
-     "verified_at": "2026-12-22T08:50:00Z"
+     "verified_at": "2026-12-23T08:50:00Z"
     }
    },
    "rejected": []
@@ -191,7 +195,7 @@
    "rejected": []
   },
   "d82spc": {
-   "checked_at": "2026-12-22T08:50:00Z",
+   "checked_at": "2026-12-23T08:50:00Z",
    "fields": {},
    "rejected": []
   },
@@ -305,7 +309,7 @@
    "rejected": []
   },
   "indisc": {
-   "checked_at": "2026-12-19T08:40:00Z",
+   "checked_at": "2026-12-23T08:50:00Z",
    "fields": {
     "discord_url": {
      "field": "discord_url",
@@ -313,7 +317,7 @@
      "quote": "<https://discord.gg/9hfvD3XKpf>",
      "url": "https://www.indisc.com/",
      "value": "https://discord.gg/9hfvD3XKpf",
-     "verified_at": "2026-12-19T08:40:00Z"
+     "verified_at": "2026-12-23T08:50:00Z"
     },
     "event_end": {
      "field": "event_end",
@@ -321,7 +325,7 @@
      "quote": "February 4th - 7th, 2027",
      "url": "https://www.indisc.com/",
      "value": "2027-02-07",
-     "verified_at": "2026-12-19T08:40:00Z"
+     "verified_at": "2026-12-23T08:50:00Z"
     },
     "event_start": {
      "field": "event_start",
@@ -329,7 +333,7 @@
      "quote": "February 4th - 7th, 2027",
      "url": "https://www.indisc.com/",
      "value": "2027-02-04",
-     "verified_at": "2026-12-19T08:40:00Z"
+     "verified_at": "2026-12-23T08:50:00Z"
     },
     "reg_status": {
      "field": "reg_status",
@@ -337,7 +341,7 @@
      "quote": "Get Tickets <https://buytickets.at/iepinball/2352180>",
      "url": "https://www.indisc.com/",
      "value": "open",
-     "verified_at": "2026-12-19T08:40:00Z"
+     "verified_at": "2026-12-23T08:50:00Z"
     },
     "reg_url": {
      "field": "reg_url",
@@ -345,7 +349,7 @@
      "quote": "Get Tickets <https://buytickets.at/iepinball/2352180>",
      "url": "https://www.indisc.com/",
      "value": "https://buytickets.at/iepinball/2352180",
-     "verified_at": "2026-12-19T08:40:00Z"
+     "verified_at": "2026-12-23T08:50:00Z"
     }
    },
    "rejected": []
@@ -380,7 +384,7 @@
    "rejected": []
   },
   "nepc": {
-   "checked_at": "2026-12-15T08:45:00Z",
+   "checked_at": "2026-12-23T08:50:00Z",
    "fields": {},
    "rejected": []
   },
@@ -495,7 +499,7 @@
    "rejected": []
   },
   "pinmasters": {
-   "checked_at": "2026-12-22T08:50:00Z",
+   "checked_at": "2026-12-23T08:50:00Z",
    "fields": {
     "event_end": {
      "field": "event_end",
@@ -503,7 +507,7 @@
      "quote": "scheduled for March 5-7, 2027 at Tilt Amusements",
      "url": "https://www.ifpapinball.com/tournament_pages/pinmasters/",
      "value": "2027-03-07",
-     "verified_at": "2026-12-22T08:50:00Z"
+     "verified_at": "2026-12-23T08:50:00Z"
     },
     "event_start": {
      "field": "event_start",
@@ -511,7 +515,7 @@
      "quote": "scheduled for March 5-7, 2027 at Tilt Amusements",
      "url": "https://www.ifpapinball.com/tournament_pages/pinmasters/",
      "value": "2027-03-05",
-     "verified_at": "2026-12-22T08:50:00Z"
+     "verified_at": "2026-12-23T08:50:00Z"
     },
     "player_cap": {
      "field": "player_cap",
@@ -519,7 +523,7 @@
      "quote": "limited to 144 players",
      "url": "https://www.ifpapinball.com/2027-ifpa-pin-masters-world-pin-golf-championships-registration-scheduled-for-january-2nd/",
      "value": 144,
-     "verified_at": "2026-12-22T08:50:00Z"
+     "verified_at": "2026-12-23T08:50:00Z"
     },
     "reg_opens": {
      "field": "reg_opens",
@@ -528,7 +532,7 @@
      "tz": "America/Chicago",
      "url": "https://www.ifpapinball.com/2027-ifpa-pin-masters-world-pin-golf-championships-registration-scheduled-for-january-2nd/",
      "value": "2027-01-02T10:00",
-     "verified_at": "2026-12-22T08:50:00Z"
+     "verified_at": "2026-12-23T08:50:00Z"
     },
     "reg_status": {
      "field": "reg_status",
@@ -536,7 +540,7 @@
      "quote": "Registration will open on Saturday, January 2nd at 10:00 AM CST.",
      "url": "https://www.ifpapinball.com/2027-ifpa-pin-masters-world-pin-golf-championships-registration-scheduled-for-january-2nd/",
      "value": "not_open",
-     "verified_at": "2026-12-22T08:50:00Z"
+     "verified_at": "2026-12-23T08:50:00Z"
     }
    },
    "rejected": []
@@ -585,7 +589,7 @@
    "rejected": []
   },
   "qcsweekendlevel1matchpla": {
-   "checked_at": "2026-12-15T08:45:00Z",
+   "checked_at": "2026-12-23T08:50:00Z",
    "fields": {},
    "rejected": []
   },
@@ -649,7 +653,7 @@
    "rejected": []
   },
   "sss": {
-   "checked_at": "2026-12-21T08:50:00Z",
+   "checked_at": "2026-12-23T08:50:00Z",
    "fields": {},
    "rejected": []
   },
@@ -710,7 +714,7 @@
    "rejected": []
   },
   "yegpin": {
-   "checked_at": "2026-12-22T08:50:00Z",
+   "checked_at": "2026-12-23T08:50:00Z",
    "fields": {
     "event_end": {
      "field": "event_end",
@@ -718,7 +722,7 @@
      "quote": "May 20th – 23th, 2027",
      "url": "https://www.yegpin.com/",
      "value": "2027-05-23",
-     "verified_at": "2026-12-22T08:50:00Z"
+     "verified_at": "2026-12-23T08:50:00Z"
     },
     "event_start": {
      "field": "event_start",
@@ -726,7 +730,7 @@
      "quote": "May 20th – 23th, 2027",
      "url": "https://www.yegpin.com/",
      "value": "2027-05-20",
-     "verified_at": "2026-12-22T08:50:00Z"
+     "verified_at": "2026-12-23T08:50:00Z"
     },
     "reg_opens": {
      "field": "reg_opens",
@@ -735,7 +739,7 @@
      "tz": "America/Edmonton",
      "url": "https://www.yegpin.com/",
      "value": "2027-01-12T12:00",
-     "verified_at": "2026-12-22T08:50:00Z"
+     "verified_at": "2026-12-23T08:50:00Z"
     },
     "reg_status": {
      "field": "reg_status",
@@ -743,7 +747,7 @@
      "quote": "Tournament tickets will be for public sale starting at noon MST on January 12, 2027.",
      "url": "https://www.yegpin.com/",
      "value": "not_open",
-     "verified_at": "2026-12-22T08:50:00Z"
+     "verified_at": "2026-12-23T08:50:00Z"
     },
     "reg_url": {
      "field": "reg_url",
@@ -751,7 +755,7 @@
      "quote": "GET TICKETS <https://buytickets.at/diehardpinballleague/2507651>",
      "url": "https://www.yegpin.com/",
      "value": "https://buytickets.at/diehardpinballleague/2507651",
-     "verified_at": "2026-12-22T08:50:00Z"
+     "verified_at": "2026-12-23T08:50:00Z"
     }
    },
    "rejected": []
@@ -787,5 +791,5 @@
    "rejected": []
   }
  },
- "verified_at": "2026-12-22T08:36:55+00:00"
+ "verified_at": "2026-12-23T08:36:24+00:00"
 }
