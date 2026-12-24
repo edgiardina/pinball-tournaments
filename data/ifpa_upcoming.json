@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T08:38:00+00:00",
+ "generated_at": "2026-12-24T16:46:56+00:00",
  "events": {
   "indisc": [
    {
@@ -619,7 +619,7 @@
   },
   "stlouis": {
    "season": 2026,
-   "ifpa_id": 121994
+   "ifpa_id": 121827
   },
   "tpf": {
    "season": 2027,
