@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T16:46:56+00:00",
+ "generated_at": "2026-12-26T15:54:52+00:00",
  "events": {
   "indisc": [
    {
@@ -209,7 +209,32 @@
   "flippersm": [],
   "pintastic": [],
   "expo": [],
-  "bpac": [],
+  "bpac": [
+   {
+    "ifpa_id": 127491,
+    "name": "Moorooka Open",
+    "division": "Main Tournament",
+    "start": "2027-06-15",
+    "end": "2027-06-16",
+    "city": "Brisbane",
+    "stateprov": "QLD",
+    "country": "AU",
+    "website": "http://www.bnepac.org",
+    "prereg_flag_date": null
+   },
+   {
+    "ifpa_id": 127492,
+    "name": "Brisbane Masters",
+    "division": "Main Tournament",
+    "start": "2027-06-19",
+    "end": "2027-06-20",
+    "city": "Brisbane",
+    "stateprov": "QLD",
+    "country": "AU",
+    "website": "http://www.bnepac.org",
+    "prereg_flag_date": null
+   }
+  ],
   "nwpas": [],
   "hpo": [],
   "tpf": [
