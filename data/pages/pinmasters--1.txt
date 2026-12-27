@@ -1,14 +1,14 @@
 <https://www.ifpapinball.com/>
 
+<https://sternpinball.com/game/the-uncanny-x-men/>
+
 <http://pinshades.me/>
 
-<https://sternpinball.com/game/metallica-remastered/>
-
-<https://pasttimesarcade.com/>
-
-<https://fortwaynepinball.com/>
+<https://sternpinball.com/game/elviras-house-of-horrors/>
 
 <http://tiltamusements.com/>
+
+<http://shop.colordmd.com/colordmd-replacement-display-sigma/>
 
 About
 
@@ -322,13 +322,13 @@ Points
 
 Jason Zahler <https://www.ifpapinball.com/player.php?p=11938>
 
-3535.80
+3535.81
 
 2
 
 Zach McCarthy <https://www.ifpapinball.com/player.php?p=8202>
 
-3015.60
+3015.61
 
 3
 
@@ -340,19 +340,19 @@ Arvid Flygare <https://www.ifpapinball.com/player.php?p=49549>
 
 Viggo Löwgren <https://www.ifpapinball.com/player.php?p=16004>
 
-2921.25
+2921.26
 
 5
 
 Escher Lefkoff <https://www.ifpapinball.com/player.php?p=1605>
 
-2797.98
+2797.99
 
 6
 
 Eric Stone <https://www.ifpapinball.com/player.php?p=90>
 
-2719.91
+2719.92
 
 7
 
@@ -364,7 +364,7 @@ Timber Engelbeen <https://www.ifpapinball.com/player.php?p=9604>
 
 Raymond Davidson <https://www.ifpapinball.com/player.php?p=2576>
 
-2456.93
+2456.94
 
 9
 
@@ -376,13 +376,13 @@ Gregory Kennedy <https://www.ifpapinball.com/player.php?p=18933>
 
 Jared August <https://www.ifpapinball.com/player.php?p=10654>
 
-2209.12
+2209.13
 
 11
 
 Daniele Celestino Acciari <https://www.ifpapinball.com/player.php?p=1256>
 
-2202.26
+2202.27
 
 12
 
@@ -394,43 +394,43 @@ Sterling Mitoska <https://www.ifpapinball.com/player.php?p=43171>
 
 Jack Slovacek <https://www.ifpapinball.com/player.php?p=20479>
 
-2097.31
+2097.32
 
 14
 
 Lukas Ott <https://www.ifpapinball.com/player.php?p=35399>
 
-2056.27
+2056.28
 
 15
 
 Paul Englert <https://www.ifpapinball.com/player.php?p=33082>
 
-1880.17
+1880.18
 
 16
 
 Dante Oliva <https://www.ifpapinball.com/player.php?p=17253>
 
-1872.64
+1872.65
 
 17
 
 Noah Sicard <https://www.ifpapinball.com/player.php?p=109318>
 
-1869.29
+1869.30
 
 18
 
 Luke Nahorniak <https://www.ifpapinball.com/player.php?p=29954>
 
-1791.77
+1791.78
 
 19
 
 Tim Hansen <https://www.ifpapinball.com/player.php?p=1376>
 
-1770.82
+1770.83
 
 20
 
@@ -442,7 +442,7 @@ Carlos Delaserda <https://www.ifpapinball.com/player.php?p=40612>
 
 Preston Currie <https://www.ifpapinball.com/player.php?p=86367>
 
-1717.63
+1717.64
 
 22
 
@@ -460,13 +460,13 @@ Walt Wood <https://www.ifpapinball.com/player.php?p=7176>
 
 Peter Andersen <https://www.ifpapinball.com/player.php?p=21932>
 
-1652.68
+1652.69
 
 25
 
 Wilfred Johnsen <https://www.ifpapinball.com/player.php?p=94099>
 
-1640.64
+1640.65
 
 Rank
 
@@ -478,7 +478,7 @@ Points
 
 Jane Verwys <https://www.ifpapinball.com/player.php?p=53105>
 
-660.52
+660.53
 
 2
 
