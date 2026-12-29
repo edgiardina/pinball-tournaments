@@ -1,12 +1,12 @@
 {
- "event_id": "kpo",
- "checked_at": "2026-12-21T08:50:00Z",
- "claims": [
-  {
-   "field": "headline",
-   "value": "Because of this, we have made the difficult decision to postpone KPO for one year.",
-   "quote": "Because of this, we have made the difficult decision to postpone KPO for one year.",
-   "url": "https://pinballtournament.no/"
-  }
- ]
+  "event_id": "kpo",
+  "checked_at": "2026-12-29T08:36:47Z",
+  "claims": [
+    {
+      "field": "headline",
+      "value": "Because of this, we have made the difficult decision to postpone KPO for one year.",
+      "quote": "Because of this, we have made the difficult decision to postpone KPO for one year.",
+      "url": "https://pinballtournament.no/"
+    }
+  ]
 }

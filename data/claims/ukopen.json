@@ -1,12 +1,12 @@
 {
- "event_id": "ukopen",
- "checked_at": "2026-12-21T08:50:00Z",
- "claims": [
-  {
-   "field": "discord_url",
-   "value": "https://discord.gg/pdYhyUHZjx",
-   "quote": "UK Open Discord <https://discord.gg/pdYhyUHZjx>",
-   "url": "https://www.ukopen.net/"
-  }
- ]
+  "event_id": "ukopen",
+  "checked_at": "2026-12-29T08:36:47Z",
+  "claims": [
+    {
+      "field": "discord_url",
+      "value": "https://discord.gg/pdYhyUHZjx",
+      "quote": "UK Open Discord <https://discord.gg/pdYhyUHZjx>",
+      "url": "https://www.ukopen.net/"
+    }
+  ]
 }

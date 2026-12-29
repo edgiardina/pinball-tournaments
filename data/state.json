@@ -99,7 +99,7 @@
    "rejected": []
   },
   "auspo": {
-   "checked_at": "2026-12-28T08:50:00Z",
+   "checked_at": "2026-12-29T08:36:47Z",
    "fields": {},
    "rejected": []
   },
@@ -109,7 +109,7 @@
    "rejected": []
   },
   "beast": {
-   "checked_at": "2026-12-21T08:50:00Z",
+   "checked_at": "2026-12-29T08:36:47Z",
    "fields": {
     "event_end": {
      "field": "event_end",
@@ -117,7 +117,7 @@
      "quote": "It’s Year 5 of THE BEAST! July 8-11, 2027 at Pocketeer Billiards in Buffalo, NY.",
      "url": "https://www.pinballprofile.com/thebeast/",
      "value": "2027-07-11",
-     "verified_at": "2026-12-21T08:50:00Z"
+     "verified_at": "2026-12-29T08:36:47Z"
     },
     "event_start": {
      "field": "event_start",
@@ -125,7 +125,7 @@
      "quote": "It’s Year 5 of THE BEAST! July 8-11, 2027 at Pocketeer Billiards in Buffalo, NY.",
      "url": "https://www.pinballprofile.com/thebeast/",
      "value": "2027-07-08",
-     "verified_at": "2026-12-21T08:50:00Z"
+     "verified_at": "2026-12-29T08:36:47Z"
     },
     "player_cap": {
      "field": "player_cap",
@@ -133,7 +133,7 @@
      "quote": "Limited to 150 players.",
      "url": "https://www.pinballprofile.com/thebeast/",
      "value": 150,
-     "verified_at": "2026-12-21T08:50:00Z"
+     "verified_at": "2026-12-29T08:36:47Z"
     },
     "reg_opens": {
      "field": "reg_opens",
@@ -142,7 +142,7 @@
      "tz": "America/New_York",
      "url": "https://www.pinballprofile.com/thebeast/",
      "value": "2027-02-26T18:00",
-     "verified_at": "2026-12-21T08:50:00Z"
+     "verified_at": "2026-12-29T08:36:47Z"
     }
    },
    "rejected": []
@@ -153,7 +153,7 @@
    "rejected": []
   },
   "bpac": {
-   "checked_at": "2026-12-21T08:50:00Z",
+   "checked_at": "2026-12-29T08:36:47Z",
    "fields": {},
    "rejected": []
   },
@@ -180,7 +180,7 @@
    "rejected": []
   },
   "calextreme": {
-   "checked_at": "2026-12-21T08:50:00Z",
+   "checked_at": "2026-12-29T08:36:47Z",
    "fields": {},
    "rejected": []
   },
@@ -195,7 +195,7 @@
    "rejected": []
   },
   "d82spc": {
-   "checked_at": "2026-12-28T08:50:00Z",
+   "checked_at": "2026-12-29T08:36:47Z",
    "fields": {},
    "rejected": []
   },
@@ -225,7 +225,7 @@
    "rejected": []
   },
   "expo": {
-   "checked_at": "2026-12-21T08:50:00Z",
+   "checked_at": "2026-12-29T08:36:47Z",
    "fields": {
     "event_end": {
      "field": "event_end",
@@ -233,7 +233,7 @@
      "quote": "October 13 - October 16, 2027",
      "url": "https://pinballexpo.com/tournament-schedule/",
      "value": "2027-10-16",
-     "verified_at": "2026-12-21T08:50:00Z"
+     "verified_at": "2026-12-29T08:36:47Z"
     },
     "event_start": {
      "field": "event_start",
@@ -241,7 +241,7 @@
      "quote": "October 13 - October 16, 2027",
      "url": "https://pinballexpo.com/tournament-schedule/",
      "value": "2027-10-13",
-     "verified_at": "2026-12-21T08:50:00Z"
+     "verified_at": "2026-12-29T08:36:47Z"
     }
    },
    "rejected": []
@@ -252,12 +252,12 @@
    "rejected": []
   },
   "flippersm": {
-   "checked_at": "2026-12-21T08:50:00Z",
+   "checked_at": "2026-12-29T08:36:47Z",
    "fields": {},
    "rejected": []
   },
   "freeplayflorida": {
-   "checked_at": "2026-12-21T08:50:00Z",
+   "checked_at": "2026-12-29T08:36:47Z",
    "fields": {},
    "rejected": []
   },
@@ -277,7 +277,7 @@
    "rejected": []
   },
   "gspf": {
-   "checked_at": "2026-12-21T08:50:00Z",
+   "checked_at": "2026-12-29T08:36:47Z",
    "fields": {
     "event_end": {
      "field": "event_end",
@@ -285,7 +285,7 @@
      "quote": "MAY 14th-16th, 2027",
      "url": "https://www.goldenstatepinball.org/tournament/",
      "value": "2027-05-16",
-     "verified_at": "2026-12-21T08:50:00Z"
+     "verified_at": "2026-12-29T08:36:47Z"
     },
     "event_start": {
      "field": "event_start",
@@ -293,7 +293,7 @@
      "quote": "MAY 14th-16th, 2027",
      "url": "https://www.goldenstatepinball.org/tournament/",
      "value": "2027-05-14",
-     "verified_at": "2026-12-21T08:50:00Z"
+     "verified_at": "2026-12-29T08:36:47Z"
     }
    },
    "rejected": []
@@ -304,7 +304,7 @@
    "rejected": []
   },
   "hpo": {
-   "checked_at": "2026-12-21T08:50:00Z",
+   "checked_at": "2026-12-29T08:36:47Z",
    "fields": {},
    "rejected": []
   },
@@ -355,7 +355,7 @@
    "rejected": []
   },
   "kpo": {
-   "checked_at": "2026-12-21T08:50:00Z",
+   "checked_at": "2026-12-29T08:36:47Z",
    "fields": {
     "headline": {
      "field": "headline",
@@ -363,13 +363,13 @@
      "quote": "Because of this, we have made the difficult decision to postpone KPO for one year.",
      "url": "https://pinballtournament.no/",
      "value": "Because of this, we have made the difficult decision to postpone KPO for one year.",
-     "verified_at": "2026-12-21T08:50:00Z"
+     "verified_at": "2026-12-29T08:36:47Z"
     }
    },
    "rejected": []
   },
   "louisville": {
-   "checked_at": "2026-12-21T08:50:00Z",
+   "checked_at": "2026-12-29T08:36:47Z",
    "fields": {},
    "rejected": []
   },
@@ -394,7 +394,7 @@
    "rejected": []
   },
   "nwpas": {
-   "checked_at": "2026-12-21T08:50:00Z",
+   "checked_at": "2026-12-29T08:36:47Z",
    "fields": {
     "event_end": {
      "field": "event_end",
@@ -402,7 +402,7 @@
      "quote": "join us for the fun June 4-6 at the 2027 Northwest Pinball & Arcade Show!",
      "url": "https://www.nwpinballshow.com/",
      "value": "2027-06-06",
-     "verified_at": "2026-12-21T08:50:00Z"
+     "verified_at": "2026-12-29T08:36:47Z"
     },
     "event_start": {
      "field": "event_start",
@@ -410,13 +410,13 @@
      "quote": "join us for the fun June 4-6 at the 2027 Northwest Pinball & Arcade Show!",
      "url": "https://www.nwpinballshow.com/",
      "value": "2027-06-04",
-     "verified_at": "2026-12-21T08:50:00Z"
+     "verified_at": "2026-12-29T08:36:47Z"
     }
    },
    "rejected": []
   },
   "nwpc": {
-   "checked_at": "2026-12-21T08:50:00Z",
+   "checked_at": "2026-12-29T08:36:47Z",
    "fields": {
     "event_end": {
      "field": "event_end",
@@ -424,7 +424,7 @@
      "quote": "2027 target dates are August 26-29, all details To Be Confirmed.",
      "url": "https://www.nwpinballchamps.com/",
      "value": "2027-08-29",
-     "verified_at": "2026-12-21T08:50:00Z"
+     "verified_at": "2026-12-29T08:36:47Z"
     },
     "event_start": {
      "field": "event_start",
@@ -432,7 +432,7 @@
      "quote": "2027 target dates are August 26-29, all details To Be Confirmed.",
      "url": "https://www.nwpinballchamps.com/",
      "value": "2027-08-26",
-     "verified_at": "2026-12-21T08:50:00Z"
+     "verified_at": "2026-12-29T08:36:47Z"
     },
     "headline": {
      "field": "headline",
@@ -440,7 +440,7 @@
      "quote": "2027 target dates are August 26-29, all details To Be Confirmed.",
      "url": "https://www.nwpinballchamps.com/",
      "value": "2027 target dates are August 26-29, all details To Be Confirmed.",
-     "verified_at": "2026-12-21T08:50:00Z"
+     "verified_at": "2026-12-29T08:36:47Z"
     }
    },
    "rejected": []
@@ -451,7 +451,7 @@
    "rejected": []
   },
   "papa": {
-   "checked_at": "2026-12-21T08:50:00Z",
+   "checked_at": "2026-12-29T08:36:47Z",
    "fields": {
     "headline": {
      "field": "headline",
@@ -459,7 +459,7 @@
      "quote": "relaunching soon",
      "url": "https://papa.org/",
      "value": "relaunching soon",
-     "verified_at": "2026-12-21T08:50:00Z"
+     "verified_at": "2026-12-29T08:36:47Z"
     }
    },
    "rejected": []
@@ -475,7 +475,7 @@
    "rejected": []
   },
   "pinburgh": {
-   "checked_at": "2026-12-21T08:50:00Z",
+   "checked_at": "2026-12-29T08:36:47Z",
    "fields": {},
    "rejected": []
   },
@@ -485,7 +485,7 @@
    "rejected": []
   },
   "pinfest": {
-   "checked_at": "2026-12-21T08:50:00Z",
+   "checked_at": "2026-12-29T08:36:47Z",
    "fields": {
     "headline": {
      "field": "headline",
@@ -493,13 +493,13 @@
      "quote": "Details to follow",
      "url": "https://www.ukpinfest.com/competition/",
      "value": "Details to follow",
-     "verified_at": "2026-12-21T08:50:00Z"
+     "verified_at": "2026-12-29T08:36:47Z"
     }
    },
    "rejected": []
   },
   "pinmasters": {
-   "checked_at": "2026-12-28T08:50:00Z",
+   "checked_at": "2026-12-29T08:36:47Z",
    "fields": {
     "event_end": {
      "field": "event_end",
@@ -507,7 +507,7 @@
      "quote": "scheduled for March 5-7, 2027 at Tilt Amusements",
      "url": "https://www.ifpapinball.com/tournament_pages/pinmasters/",
      "value": "2027-03-07",
-     "verified_at": "2026-12-28T08:50:00Z"
+     "verified_at": "2026-12-29T08:36:47Z"
     },
     "event_start": {
      "field": "event_start",
@@ -515,7 +515,7 @@
      "quote": "scheduled for March 5-7, 2027 at Tilt Amusements",
      "url": "https://www.ifpapinball.com/tournament_pages/pinmasters/",
      "value": "2027-03-05",
-     "verified_at": "2026-12-28T08:50:00Z"
+     "verified_at": "2026-12-29T08:36:47Z"
     },
     "player_cap": {
      "field": "player_cap",
@@ -523,7 +523,7 @@
      "quote": "limited to 144 players",
      "url": "https://www.ifpapinball.com/2027-ifpa-pin-masters-world-pin-golf-championships-registration-scheduled-for-january-2nd/",
      "value": 144,
-     "verified_at": "2026-12-28T08:50:00Z"
+     "verified_at": "2026-12-29T08:36:47Z"
     },
     "reg_opens": {
      "field": "reg_opens",
@@ -532,7 +532,7 @@
      "tz": "America/Chicago",
      "url": "https://www.ifpapinball.com/2027-ifpa-pin-masters-world-pin-golf-championships-registration-scheduled-for-january-2nd/",
      "value": "2027-01-02T10:00",
-     "verified_at": "2026-12-28T08:50:00Z"
+     "verified_at": "2026-12-29T08:36:47Z"
     },
     "reg_status": {
      "field": "reg_status",
@@ -540,7 +540,7 @@
      "quote": "Registration will open on Saturday, January 2nd at 10:00 AM CST.",
      "url": "https://www.ifpapinball.com/2027-ifpa-pin-masters-world-pin-golf-championships-registration-scheduled-for-january-2nd/",
      "value": "not_open",
-     "verified_at": "2026-12-28T08:50:00Z"
+     "verified_at": "2026-12-29T08:36:47Z"
     }
    },
    "rejected": []
@@ -648,7 +648,7 @@
    "rejected": []
   },
   "spacecity": {
-   "checked_at": "2026-12-21T08:50:00Z",
+   "checked_at": "2026-12-29T08:36:47Z",
    "fields": {},
    "rejected": []
   },
@@ -658,7 +658,7 @@
    "rejected": []
   },
   "starfighters": {
-   "checked_at": "2026-12-21T08:50:00Z",
+   "checked_at": "2026-12-29T08:36:47Z",
    "fields": {},
    "rejected": []
   },
@@ -673,15 +673,23 @@
    "rejected": []
   },
   "tpf": {
-   "checked_at": "2026-12-22T08:50:00Z",
+   "checked_at": "2026-12-29T08:36:47Z",
    "fields": {
+    "player_cap": {
+     "field": "player_cap",
+     "first_seen_at": "2026-12-29T08:36:47Z",
+     "quote": "160 Tournament Tickets slots sold out",
+     "url": "https://texaspinball.com/tournaments/",
+     "value": 160,
+     "verified_at": "2026-12-29T08:36:47Z"
+    },
     "reg_status": {
      "field": "reg_status",
      "first_seen_at": "2026-11-20T00:35:34+00:00",
      "quote": "you can still register on our wait list to fill any cancellations",
      "url": "https://texaspinball.com/tournaments/",
      "value": "waitlist",
-     "verified_at": "2026-12-22T08:50:00Z"
+     "verified_at": "2026-12-29T08:36:47Z"
     },
     "reg_url": {
      "field": "reg_url",
@@ -689,13 +697,13 @@
      "quote": "Purchase Ticket <https://texaspinball.com/store/#Tickets>",
      "url": "https://texaspinball.com/tournaments/",
      "value": "https://texaspinball.com/store/#Tickets",
-     "verified_at": "2026-12-22T08:50:00Z"
+     "verified_at": "2026-12-29T08:36:47Z"
     }
    },
    "rejected": []
   },
   "ukopen": {
-   "checked_at": "2026-12-21T08:50:00Z",
+   "checked_at": "2026-12-29T08:36:47Z",
    "fields": {
     "discord_url": {
      "field": "discord_url",
@@ -703,7 +711,7 @@
      "quote": "UK Open Discord <https://discord.gg/pdYhyUHZjx>",
      "url": "https://www.ukopen.net/",
      "value": "https://discord.gg/pdYhyUHZjx",
-     "verified_at": "2026-12-21T08:50:00Z"
+     "verified_at": "2026-12-29T08:36:47Z"
     }
    },
    "rejected": []
@@ -714,7 +722,7 @@
    "rejected": []
   },
   "yegpin": {
-   "checked_at": "2026-12-28T08:50:00Z",
+   "checked_at": "2026-12-29T08:36:47Z",
    "fields": {
     "event_end": {
      "field": "event_end",
@@ -722,7 +730,7 @@
      "quote": "May 20th – 23th, 2027",
      "url": "https://www.yegpin.com/",
      "value": "2027-05-23",
-     "verified_at": "2026-12-28T08:50:00Z"
+     "verified_at": "2026-12-29T08:36:47Z"
     },
     "event_start": {
      "field": "event_start",
@@ -730,7 +738,7 @@
      "quote": "May 20th – 23th, 2027",
      "url": "https://www.yegpin.com/",
      "value": "2027-05-20",
-     "verified_at": "2026-12-28T08:50:00Z"
+     "verified_at": "2026-12-29T08:36:47Z"
     },
     "reg_opens": {
      "field": "reg_opens",
@@ -739,7 +747,7 @@
      "tz": "America/Edmonton",
      "url": "https://www.yegpin.com/",
      "value": "2027-01-12T12:00",
-     "verified_at": "2026-12-28T08:50:00Z"
+     "verified_at": "2026-12-29T08:36:47Z"
     },
     "reg_status": {
      "field": "reg_status",
@@ -747,7 +755,7 @@
      "quote": "Tournament tickets will be for public sale starting at noon MST on January 12, 2027.",
      "url": "https://www.yegpin.com/",
      "value": "not_open",
-     "verified_at": "2026-12-28T08:50:00Z"
+     "verified_at": "2026-12-29T08:36:47Z"
     },
     "reg_url": {
      "field": "reg_url",
@@ -755,13 +763,13 @@
      "quote": "GET TICKETS <https://buytickets.at/diehardpinballleague/2507651>",
      "url": "https://www.yegpin.com/",
      "value": "https://buytickets.at/diehardpinballleague/2507651",
-     "verified_at": "2026-12-28T08:50:00Z"
+     "verified_at": "2026-12-29T08:36:47Z"
     }
    },
    "rejected": []
   },
   "zoo": {
-   "checked_at": "2026-12-21T08:50:00Z",
+   "checked_at": "2026-12-29T08:36:47Z",
    "fields": {
     "event_end": {
      "field": "event_end",
@@ -769,7 +777,7 @@
      "quote": "April 15-17, 2027",
      "url": "https://pinballatthezoo.com/",
      "value": "2027-04-17",
-     "verified_at": "2026-12-21T08:50:00Z"
+     "verified_at": "2026-12-29T08:36:47Z"
     },
     "event_start": {
      "field": "event_start",
@@ -777,7 +785,7 @@
      "quote": "April 15-17, 2027",
      "url": "https://pinballatthezoo.com/",
      "value": "2027-04-15",
-     "verified_at": "2026-12-21T08:50:00Z"
+     "verified_at": "2026-12-29T08:36:47Z"
     },
     "reg_method": {
      "field": "reg_method",
@@ -785,11 +793,11 @@
      "quote": "Best Game/Herb style qualifying on at least 6 machines. Cost is $1 per game.",
      "url": "https://pinballatthezoo.com/",
      "value": "walk_up",
-     "verified_at": "2026-12-21T08:50:00Z"
+     "verified_at": "2026-12-29T08:36:47Z"
     }
    },
    "rejected": []
   }
  },
- "verified_at": "2026-12-28T08:36:22+00:00"
+ "verified_at": "2026-12-29T08:36:47+00:00"
 }
