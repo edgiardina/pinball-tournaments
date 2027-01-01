@@ -335,7 +335,7 @@ Address:
 Email:
 
 info@yegpin.com
-<https://www.yegpin.com/cdn-cgi/l/email-protection#bcd5d2dad39a9f8c8a88879a9f8d8e8d879a9f8d8c8d879a9f8d8c8f87ccd59a9f8d8d8c8792df9a9f8d8d8d87d1>
+<https://www.yegpin.com/cdn-cgi/l/email-protection#ff9691d9dccecfcdc4d9dccececec4d9dccfc9cbc4d9dccecdcec4d9dccecfcec4988f96d9dccececfc4d19cd9dccececec492>
 
 <https://www.facebook.com/events/566414190859095/>
 
@@ -345,4 +345,4 @@ info@yegpin.com
 
 <https://www.twitch.tv/diehardpinball>
 
-Copyright © 2026 YEGPIN Pinball & Arcade Expo
+Copyright © 2027 YEGPIN Pinball & Arcade Expo
